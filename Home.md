@@ -21,12 +21,12 @@ commitsigs = C:\utils\thg.extensions\commitsigs\commitsigs.py
 
 [gpg]
 cmd = gpg2
-key = 0E88590F
+key = GPGKEYID
 
 [commitsigs]
 scheme = gnupg
 gnupg.path = gpg2
-gnupg.flags = --local-user oliver@domain.tld
+gnupg.flags = --local-user name@domain.tld
 ```
 
-The line with `0E88590F` will be *your* key ID obviously and `oliver@domain.tld` will be one identity associated with a key.
+The line with `GPGKEYID` will be *your* key ID (the 8 hexadecimal digits) obviously and `name@domain.tld` will be one identity associated with a key.
