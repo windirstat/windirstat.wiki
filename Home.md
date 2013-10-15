@@ -1,42 +1,32 @@
 # Welcome
 
-Welcome to your wiki! This is the default page we've installed for your convenience. Go ahead and edit it.
+Welcome to the WinDirStat Wiki. It uses [Markdown](http://daringfireball.net/projects/markdown/) syntax, which is relatively simple. Most of what will be stored here will be relevant to contributors and so on, but not to end users.
 
-## Wiki features
+# How to contribute to WinDirStat
 
-This wiki uses the [Markdown](http://daringfireball.net/projects/markdown/) syntax.
+The best approach is to fork the repository here and then send pull requests. If you become a frequent contributor and wish to join the project, this can be done, too. That will give you direct push access (provided you are put into the respective group).
 
-The wiki itself is actually a mercurial repository, which means you can clone it, edit it locally/offline, add images or any other file type, and push it back to us. It will be live immediately.
+Now, for pull requests there is a requirement. All commits in the pull requests have to be GPG-signed. The reason for this is that if you contribute, you contribute under the project license. The fact that you sign your commits means that you take responsibility for those commits in the sense that you will never be able to revoke your contribution under GPL again and that you basically state that the committed code is yours (no copyright infringement in any way).
 
-Go ahead and try:
+The method to sign is trivial. In your `~/.hgrc` or the local clone's `.hg/hgrc` or in your `Mercurial.ini` if you are on Windows, configure the [`commitsigs` Mercurial extension](http://mercurial.selenic.com/wiki/CommitsigsExtension).
+
+In my Mercurial.ini this looks as follows (only relevant lines):
+
 
 ```
-$ hg clone https://bitbucket.org/windirstat/windirstat/wiki
+#!text
+
+[extensions]
+commitsigs = C:\utils\thg.extensions\commitsigs\commitsigs.py
+
+[gpg]
+cmd = gpg2
+key = 0E88590F
+
+[commitsigs]
+scheme = gnupg
+gnupg.path = gpg2
+gnupg.flags = --local-user oliver@domain.tld
 ```
 
-Wiki pages are normal files, with the .md extension. You can edit them locally, as well as creating new ones.
-
-## Syntax highlighting
-
-
-You can also highlight snippets of text (we use the excellent [Pygments][] library).
-
-[Pygments]: http://www.pygments.org/
-
-
-Here's an example of some Python code:
-
-```
-#!python
-
-def wiki_rocks(text):
-    formatter = lambda t: "funky"+t
-    return formatter(text)
-```
-
-
-You can check out the source of this page to see how that's done, and make sure to bookmark [the vast library of Pygment lexers][lexers], we accept the 'short name' or the 'mimetype' of anything in there.
-[lexers]: http://pygments.org/docs/lexers/
-
-
-Have fun!
+The line with `0E88590F` will be *your* key ID obviously and `oliver@domain.tld` will be one identity associated with a key.
