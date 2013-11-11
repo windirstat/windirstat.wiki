@@ -2,6 +2,15 @@
 
 Welcome to the WinDirStat Wiki. It uses [Markdown](http://daringfireball.net/projects/markdown/) syntax, which is relatively simple. Most of what will be stored here will be relevant to contributors and so on, but not to end users.
 
+# How to build WinDirStat from the source code
+
+If you want to build the source code of WinDirStat, this is relatively straightforward for the released versions, as long as you have the required Visual Studio versions (Pro edition required) and SDKs installed. This section will describe the requirements and steps in details. The source bundles that accompany releases will, on the other hand, make building WinDirStat from source as easy as possible, if you follow the steps with the described tools.
+
+**IMPORTANT** If you intend to build the source code from the Mercurial repository, you'll want to use Visual Studio 2005, 2010 (or later). The Visual Studio 2008 solution is not being maintained and support for building with Visual Studio 2003 has been abandoned. However, you are mostly on your own in such case, but look out for `.txt` and `.md` files in the root folder for clues and hints.
+
+**TBD**
+
+
 # How to contribute to WinDirStat
 
 The best approach is to fork the repository here and then send pull requests. If you become a frequent contributor and wish to join the project, this can be done, too. That will give you direct push access (provided you are put into the respective group).
