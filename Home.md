@@ -6,7 +6,11 @@ Welcome to the [WinDirStat](https://windirstat.info) Wiki. It uses [Markdown](ht
 
 This is a work in progress and contributions to the Wiki documentation are most welcome. Feel free to edit with your Bitbucket ID and let me know if there are problems doing that (i.e. if I need to change a setting or so to enable it).
 
+The Bitbucket Wikis are also repositories, so you can clone them and should be able to send pull requests as well for changes.
+
 # Contribute to WinDirStat
 
-* How to build
-* Contribute code changes to WinDirStat
+Pick from the topics below for more information:
+
+* [[Building]] WinDirStat from source code
+* [[Contribute Code]] changes to WinDirStat
