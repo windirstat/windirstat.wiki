@@ -1,6 +1,17 @@
 # How to contribute code changes to WinDirStat
 
-The best approach is to fork the repository here on Bitbucket and then send pull requests. If you become a frequent contributor and wish to join the project, this can be done, too. That will give you direct push access (provided you are put into the respective group).
+## List of requirements
+
+* Code must not break compatibility with range of OS versions supported. For versions newer than WinDirStat 1.2 this will be Windows 2000 and later.
+* Code must follow the style in the location it was added/modified.
+* Code changes should not be purely cosmetic, but if you find an error in a file you are changing anyway, follow the boy scout rule: leave the place cleaner than you found it.
+* Commits must be signed with a GPG key that has at least two signatures which themselves are signed. The identity must match the `username` setting used for the commit, unless multiple committers are involved.
+    * This also implies that you must use your real name, although you can use an email address that you designate for this purpose.
+
+
+## Change the code
+
+Fork (clone) this repository and then apply code fixes or add new features. You can find an [issue tracker here](https://bitbucket.org/windirstat/windirstat/issues?status=new&status=open). So code away to your heart's delight.
 
 ## Sign your commits
 
@@ -30,3 +41,7 @@ gnupg.flags = --local-user name@domain.tld
 The line with `GPGKEYID` will be *your* key ID (the 8 hexadecimal digits) obviously and `name@domain.tld` will be one identity associated with a key.
 
 Also you need to ensure that the version of GPG you're using is in the `PATH` (an environment variable).
+
+## Send a pull request
+
+The best approach is to fork the repository here on Bitbucket and then send pull requests. If you become a frequent contributor and wish to join the project, this can be done, too. That will give you direct push access (provided you are put into the respective group).
