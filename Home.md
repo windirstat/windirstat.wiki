@@ -19,6 +19,6 @@ Pick from the topics below for more information:
 
 # WinDirStat alternatives for other operating systems
 
-* [KDirStat](http://kdirstat.sourceforge.net/)
-* [Disk Inventory X](http://www.derlien.com/)
-* [GrandPerspective](http://grandperspectiv.sourceforge.net/)
+* [KDirStat](http://kdirstat.sourceforge.net/) (Linux and virtually any \*nix that runs KDE/X11)
+* [Disk Inventory X](http://www.derlien.com/) (OS X)
+* [GrandPerspective](http://grandperspectiv.sourceforge.net/) (OS X)
