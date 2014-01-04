@@ -93,7 +93,7 @@ Below is how this might look in screenshots:
 
 **Please note** that for this to work the working copy has to be in a location that is writable and executable at the time of issuing the command. This will execute `common\\premake4.exe`. That binary is code-signed by me (Oliver), but you can also build your own if you don't trust code built by others ;)
 
-Voila! You now have a set of solutions and projects suitable to build the source code. Well, hopefully. If not, file an [[issue]].
+Voila! You now have a set of solutions and projects suitable to build the source code. Well, hopefully. If not, file an [[Issue]].
 
 # **TBD**
 
