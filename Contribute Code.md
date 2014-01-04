@@ -2,6 +2,7 @@
 
 ## List of requirements
 
+* Code is contributed under the terms of the GPL v2 or a more liberal license (BSD, MIT, zlib) if it is a new source code file. Documentation is contributed under the terms of the GNU FDL.
 * Code must not break compatibility with range of OS versions supported. For versions newer than WinDirStat 1.2 this will be Windows 2000 and later.
 * Code must follow the style in the location it was added/modified.
 * Code changes should not be purely cosmetic, but if you find an error in a file you are changing anyway, follow the boy scout rule: leave the place cleaner than you found it.
