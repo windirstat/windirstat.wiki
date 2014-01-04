@@ -49,4 +49,10 @@ Use [GnuPG](http://www.gnupg.org/), also known as GPG, in its Windows incarnatio
 
 ## Send a pull request
 
-The best approach is to fork the repository here on Bitbucket and then send pull requests. If you become a frequent contributor and wish to join the project, this can be done, too. That will give you direct push access (provided you are put into the respective group).
+The best approach is to fork the repository here on Bitbucket and then send pull requests.
+
+### Becoming a team member
+
+If you become a frequent or substantial contributor and wish to join the project, this can be done, too. That will give you direct push access (provided you are put into the respective group).
+
+Please note that in the past people have offered to contribute code or help of other kind. Most of the times nothing was ever delivered, though. Therefore your substantial or regular contribution will be required to prove your intentions. Sorry for that. The "casual" contributor may still use pull requests via Bitbucket.
