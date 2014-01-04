@@ -4,6 +4,8 @@ Welcome to the [WinDirStat](https://windirstat.info) Wiki. It uses [Markdown](ht
 
 # Contribute to this Wiki
 
+**Note** the contents of the Wiki are subject to the [GNU FDL](http://www.gnu.org/copyleft/fdl.html).
+
 This is a work in progress and contributions to the Wiki documentation are most welcome. Feel free to edit with your Bitbucket ID and let me know if there are problems doing that (i.e. if I need to change a setting or so to enable it).
 
 The Bitbucket Wikis are also repositories, so you can clone them and should be able to send pull requests as well for changes.
@@ -13,4 +15,4 @@ The Bitbucket Wikis are also repositories, so you can clone them and should be a
 Pick from the topics below for more information:
 
 * [[Building]] WinDirStat from source code
-* [[Contribute Code]] changes to WinDirStat
+* [[Contribute Code]] changes to WinDirStat, make sure you keep in mind the requirements before contributing
