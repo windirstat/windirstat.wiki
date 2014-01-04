@@ -57,7 +57,7 @@ then make your choices and follow the wizard step by step until you finally reac
 
 After that log off and back on or reboot so that the context menu will work. I found that with an alternative file manager I can skip this step safely.
 
-### Clone from one of the repositories
+## Clone from one of the repositories
 
 Right click an empty folder you created and then pick from the context menu `TortoiseHg` followed by `Clone`. You'll see the following dialog:
 
@@ -69,14 +69,33 @@ after entering the details as shown (or adjusted depending on your needs and app
 
 The dialog will close automatically if the cloning succeeds. Should it fail (e.g. connection issue), simply retry the steps - but make sure to empty out the previously directory before attempting to clone again.
 
-#### Relevant repository URLs:
+### Relevant repository URLs:
 
 * `https://bitbucket.org/windirstat/windirstat`
 * `ssh://hg@bitbucket.org/windirstat/windirstat` (requires a Bitucket account)
 
 Of course you may also instead fork to your own Bitbucket repository and then use its URLs instead.
 
-**TBD**
+## Create the Visual Studio projects
+
+WinDirStat currently employs [`premake4-stable`](https://bitbucket.org/premake/premake-stable) for consistent creation of the projects from a template (`premake4.lua` in the root of the working copy). A script eases the steps required by simply creating all possible projects.
+
+Follow these steps:
+
+* Open a command prompt. E.g. by pressing `Win`+`R` and then entering `cmd` and hitting `Enter`.
+* Then change into the directory into which you cloned the source code in the previous step, e.g. `cd /d %USERPROFILE%\Documents\windirstat`.
+* Enter the following command `common\produce_vsprojects.cmd` and hit `Enter`.
+
+Below is how this might look in screenshots:
+
+* ![Before executing the command](images/Building/step_Create-Projects_1.png)
+* ![After the work is done executing the command](images/Building/step_Create-Projects_1.png)
+
+**Please note** that for this to work the working copy has to be in a location that is writable and executable at the time of issuing the command. This will execute `common\\premake4.exe`. That binary is code-signed by me (Oliver), but you can also build your own if you don't trust code built by others ;)
+
+Voila! You now have a set of solutions and projects suitable to build the source code. Well, hopefully. If not, file an [[issue]].
+
+# **TBD**
 
 If you want to build the source code of WinDirStat, this is relatively straightforward for the released versions, as long as you have the required Visual Studio versions (Pro edition required) and SDKs installed. This section will describe the requirements and steps in details. The source bundles that accompany releases will, on the other hand, make building WinDirStat from source as easy as possible, if you follow the steps with the described tools.
 
