@@ -89,7 +89,7 @@ Follow these steps:
 Below is how this might look in screenshots:
 
 * ![Before executing the command](images/Building/step_Create-Projects_1.png)
-* ![After the work is done executing the command](images/Building/step_Create-Projects_1.png)
+* ![After the work is done executing the command](images/Building/step_Create-Projects_2.png)
 
 **Please note** that for this to work the working copy has to be in a location that is writable and executable at the time of issuing the command. This will execute `common\\premake4.exe`. That binary is code-signed by me (Oliver), but you can also build your own if you don't trust code built by others ;)
 
