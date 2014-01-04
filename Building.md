@@ -76,9 +76,9 @@ The dialog will close automatically if the cloning succeeds. Should it fail (e.g
 
 Of course you may also instead fork to your own Bitbucket repository and then use its URLs instead.
 
-## Create the Visual Studio projects
+## Generate the Visual Studio projects
 
-WinDirStat currently employs [`premake4-stable`](https://bitbucket.org/premake/premake-stable) for consistent creation of the projects from a template (`premake4.lua` in the root of the working copy). A script eases the steps required by simply creating all possible projects.
+WinDirStat currently employs [`premake4-stable`](https://bitbucket.org/premake/premake-stable) for consistent generation of the projects from a template (`premake4.lua` in the root of the working copy). A script eases the steps required by simply creating all possible projects.
 
 Follow these steps:
 
@@ -95,8 +95,10 @@ Below is how this might look in screenshots:
 
 Voila! You now have a set of solutions and projects suitable to build the source code. Well, hopefully. If not, file an [[Issue]].
 
-# **TBD**
+## Go ahead and build the project
+
+* ![Visual Studio building the freshly generated project](images/Building/step_Build_1.png)
+
+# More to be added later
 
 If you want to build the source code of WinDirStat, this is relatively straightforward for the released versions, as long as you have the required Visual Studio versions (Pro edition required) and SDKs installed. This section will describe the requirements and steps in details. The source bundles that accompany releases will, on the other hand, make building WinDirStat from source as easy as possible, if you follow the steps with the described tools.
-
-**IMPORTANT** If you intend to build the source code from the Mercurial repository, you'll want to use Visual Studio 2005, 2010 (or later). The Visual Studio 2008 solution is not being maintained and support for building with Visual Studio 2003 has been abandoned. However, you are mostly on your own in such case, but look out for `.txt` and `.md` files in the root folder for clues and hints.
