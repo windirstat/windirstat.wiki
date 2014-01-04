@@ -1,4 +1,10 @@
-Welcome to the [WinDirStat](https://windirstat.info) Wiki. It uses [Markdown](http://daringfireball.net/projects/markdown/) syntax, which is relatively simple.
+﻿Welcome to the [WinDirStat](https://windirstat.info) Wiki. It uses [Markdown](http://daringfireball.net/projects/markdown/) syntax, which is relatively simple ([cheat sheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)).
+
+# Contact - Kontakt - Контакт
+
+* You may write us on the following page in either English, German or Russian: [contact](https://windirstat.info/contact.html)
+* Ihr könnt uns auf der folgenden Webseite entweder auf Deutsch, Englisch oder Russisch schreiben: [Kontakt](https://windirstat.info/contact.html)
+* Пишите нам на этом вебсайте на русском, на англиском или на немецком: [контакт](https://windirstat.info/contact.html)
 
 # Contribute to this Wiki
 
@@ -27,7 +33,7 @@ Logo
 ![WinDirStat logo](https://bitbucket.org/windirstat/windirstat/raw/tip/common/logo_256px.png)
 
 The logo_ was generously designed and contributed to the project by Robin
-"tuqueque" Mar�n. Follow him on Twitter [@tuquequeorg](https://twitter.com/tuquequeorg).
+"tuqueque" Marín. Follow him on Twitter [@tuquequeorg](https://twitter.com/tuquequeorg).
 
 Links
 =====

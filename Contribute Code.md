@@ -1,4 +1,4 @@
-# How to contribute code changes to WinDirStat
+﻿# How to contribute code changes to WinDirStat
 
 ## List of requirements
 
