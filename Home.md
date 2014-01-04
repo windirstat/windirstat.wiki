@@ -16,6 +16,7 @@ Pick from the topics below for more information:
 
 * [[Building]] WinDirStat from source code
 * [[Contribute Code]] changes to WinDirStat, make sure you keep in mind the requirements before contributing
+* [[Contribute Translation]]
 
 # WinDirStat alternatives for other operating systems
 
