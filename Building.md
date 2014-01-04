@@ -2,7 +2,20 @@
 
 [TOC]
 
+# Preliminary remarks
+
+In any case it's assumed that if you want to contribute code, you have a minimal understanding of the tools a developer normally uses and have worked with Visual Studio.
+
+**Note:** I cannot provide installation support for the prerequisites or support if you fail in one of these steps. Feel free to file a ticket on the [issue tracker](https://bitbucket.org/windirstat/windirstat/issues) if you have done your "homework" and feel this may be caused by faulty project settings or so.
+
+**Also note** that I am not including more than a few screenshots and brief descriptions here. If you need more guidance concerning Mercurial, refer to [hginit.com](hginit.com) an excellent tutorial on the matter. For more details I refer you to the book *Mercurial: A Definitive Guide* which can also [be downloaded and read here](http://hgbook.red-bean.com/).
+
 # Prerequisites
+
+* Visual Studio
+    * It has to be the Pro edition or better
+    * Tested versions are VS 2005, 2010, 2012 and 2013 (all Pro editions)
+* A Mercurial client
 
 # Step by step instructions
 
@@ -10,23 +23,58 @@
 
 This description uses Visual Studio 2013 for the screenshots and explanations, so use common sense whenever something is different on your Visual Studio version.
 
-**Note:** you'll probably need at least the Pro edition of Visual Studio, but I don't want to waste the time on verifying the Express edition works nor do I have the MSDN subscription level to test higher editions.
+**Note:** you'll most likely need at least the Pro edition of Visual Studio, but I don't want to waste the time on verifying the Express edition works nor do I have the MSDN subscription level to test higher editions.
+
+### Just follow the setup wizard
+
+Agree to the license agreement, then hit `Next`:
+
+![Welcome page of VS 2013 setup](images/Building/step_VS2013_1.png)
+
+Select the components you want to install. You will **have to install** the Microsoft Foundation Classes for C++, also known as MFC.
+
+![Select components to install in VS 2013 setup](images/Building/step_VS2013_2.png)
+
+Wait for the installation to finish:
+
+![Get a coffee while VS 2013 setup installs the product](images/Building/step_VS2013_3.png)
+
+And dismiss the final setup page, if successful:
+
+![VS 2013 setup final page](images/Building/step_VS2013_4.png)
 
 ## Install TortoiseHg (or another Mercurial client)
 
 For this description we'll install [TortoiseHg](http://tortoisehg.bitbucket.org/), but in general any Mercurial client will do. And if you feel happy using some foreign tool to get the code and commit, that's fine too. Just keep in mind that for example the Git/Hg tools rely on a local repository of the native type you cloned from. I found that this local repository *must* be kept archived, because any new clone will be "unrelated" and therefore the mappings between the two version control systems will break.
 
+Simply start the setup process by double-clicking the `.msi` you downloaded from the [TortoiseHg website](http://tortoisehg.bitbucket.org/):
+
+![Welcome page of the TortoiseHg setup](images/Building/step_Hg_1.png)
+
+then make your choices and follow the wizard step by step until you finally reach:
+
+![Final page of the TortoiseHg setup](images/Building/step_Hg_2.png)
+
+After that log off and back on or reboot so that the context menu will work. I found that with an alternative file manager I can skip this step safely.
+
 ### Clone from one of the repositories
 
-Relevant URLs:
+Right click an empty folder you created and then pick from the context menu `TortoiseHg` followed by `Clone`. You'll see the following dialog:
 
-* `ssh://hg@bitbucket.org/windirstat/windirstat`
-* `https://assarbad@bitbucket.org/windirstat/windirstat`
+![Clone dialog](images/Building/step_Clone_1.png)
 
+after entering the details as shown (or adjusted depending on your needs and appropriate settings), hit the `Clone` button and enjoy the progress:
 
+![Clone progress](images/Building/step_Clone_2.png)
 
+The dialog will close automatically if the cloning succeeds. Should it fail (e.g. connection issue), simply retry the steps - but make sure to empty out the previously directory before attempting to clone again.
 
+#### Relevant repository URLs:
 
+* `https://bitbucket.org/windirstat/windirstat`
+* `ssh://hg@bitbucket.org/windirstat/windirstat` (requires a Bitucket account)
+
+Of course you may also instead fork to your own Bitbucket repository and then use its URLs instead.
 
 **TBD**
 
