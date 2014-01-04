@@ -6,7 +6,7 @@
 * Code must not break compatibility with range of OS versions supported. For versions newer than WinDirStat 1.2 this will be Windows 2000 and later.
 * Code must follow the style in the location it was added/modified.
 * Code changes should not be purely cosmetic, but if you find an error in a file you are changing anyway, follow the boy scout rule: leave the place cleaner than you found it.
-* Commits must be signed with a [PGP](http://www.gnupg.org/) key that has at least two signatures which themselves are signed. The identity must match the `username` setting used for the commit, unless multiple committers are involved.
+* Commits must be signed with a [PGP](https://en.wikipedia.org/wiki/Pretty_Good_Privacy) key that has at least two signatures which themselves are signed. The identity must match the `username` setting used for the commit, unless multiple committers are involved.
     * This also implies that you must use your real name, although you can use an email address that you designate for this purpose.
 
 
