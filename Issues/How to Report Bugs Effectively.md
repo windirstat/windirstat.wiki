@@ -102,7 +102,7 @@ The programmer will want to know anything you can find out about the problem. Tr
 
 Most importantly, the programmer will want to be sure of whether they're dealing with a true intermittent fault or a machine-specific fault. They will want to know lots of details about your computer, so they can work out how it differs from theirs. A lot of these details will depend on the particular program, but one thing you should definitely be ready to provide is version numbers. The version number of the program itself, and the version number of the operating system, and probably the version numbers of any other programs that are involved in the problem.
 
-## "So I loaded the disk on to my Windows..."
+## "So I loaded the disk on to my Windows . . ."
 
 Writing clearly is essential in a bug report. If the programmer can't tell what you meant, you might as well not have said anything.
 
