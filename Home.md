@@ -21,3 +21,19 @@ Pick from the topics below for more information:
 * [KDirStat](http://kdirstat.sourceforge.net/) (Linux and virtually any \*nix that runs KDE/X11)
 * [Disk Inventory X](http://www.derlien.com/) (OS X)
 * [GrandPerspective](http://grandperspectiv.sourceforge.net/) (OS X)
+
+Logo
+====
+![WinDirStat logo](https://bitbucket.org/windirstat/windirstat/raw/tip/common/logo_256px.png)
+
+The logo_ was generously designed and contributed to the project by Robin
+"tuqueque" Marín. Follow him on Twitter [@tuquequeorg](https://twitter.com/tuquequeorg).
+
+Links
+=====
+We currently have:
+
+* a [website](https://windirstat.info/)
+* a [blog](http://blog.windirstat.info/)
+* are on Twitter as [@windirstat](https://twitter.com/windirstat)
+* have a SubReddit [r/WinDirStat](http://www.reddit.com/r/WinDirStat/)
