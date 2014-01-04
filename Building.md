@@ -1,6 +1,11 @@
-# How to build WinDirStat from the source code
+This page explains how to build WinDirStat from its source code.
 
-## Prerequisites
+# Prerequisites
+
+# Step by step instructions
+
+## Install Visual Studio
+
 
 **TBD**
 
