@@ -1,5 +1,3 @@
-# Welcome
-
 Welcome to the [WinDirStat](https://windirstat.info) Wiki. It uses [Markdown](http://daringfireball.net/projects/markdown/) syntax, which is relatively simple.
 
 # Contribute to this Wiki
