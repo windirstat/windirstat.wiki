@@ -6,7 +6,7 @@
 * Code must not break compatibility with range of OS versions supported. For versions newer than WinDirStat 1.2 this will be Windows 2000 and later.
 * Code must follow the style in the location it was added/modified.
 * Code changes should not be purely cosmetic, but if you find an error in a file you are changing anyway, follow the boy scout rule: leave the place cleaner than you found it.
-* Commits must be signed with a GPG key that has at least two signatures which themselves are signed. The identity must match the `username` setting used for the commit, unless multiple committers are involved.
+* Commits must be signed with a [PGP](http://www.gnupg.org/) key that has at least two signatures which themselves are signed. The identity must match the `username` setting used for the commit, unless multiple committers are involved.
     * This also implies that you must use your real name, although you can use an email address that you designate for this purpose.
 
 
@@ -16,12 +16,11 @@ Fork (clone) this repository and then apply code fixes or add new features. You 
 
 ## Sign your commits
 
-Now, for pull requests there is a *requirement*. All commits in the pull requests have to be GPG-signed. The reason for this is that if you contribute, you contribute under the project license. The fact that you sign your commits means that you take responsibility for those commits in the sense that you will never be able to revoke your contribution under GPL version 2 again and that you basically state that the committed code is yours (no copyright infringement in any way).
+Now, for pull requests there is a *requirement*. All commits in the pull requests have to be PGP-signed using the [`commitsigs` Mercurial extension](http://mercurial.selenic.com/wiki/CommitsigsExtension). The reason for this is that if you contribute, you contribute under the project license. The fact that you sign your commits means that you take responsibility for those commits in the sense that you will never be able to revoke your contribution under GPL v2 and that you basically state that the committed code is yours (no copyright infringement in any way).
 
 The method to sign is trivial. In your `~/.hgrc` or the local clone's `.hg/hgrc` or in your `Mercurial.ini` if you are on Windows, configure the [`commitsigs` Mercurial extension](http://mercurial.selenic.com/wiki/CommitsigsExtension).
 
 An example `Mercurial.ini` would look as follows (only relevant lines):
-
 
 ```
 #!text
@@ -42,6 +41,11 @@ gnupg.flags = --local-user name@domain.tld
 The line with `GPGKEYID` will be *your* key ID (the 8 hexadecimal digits) obviously and `name@domain.tld` will be one identity associated with a key.
 
 Also you need to ensure that the version of GPG you're using is in the `PATH` (an environment variable).
+
+### Recommended program to use for `commitsigs`
+
+Use [GnuPG](http://www.gnupg.org/), also known as GPG, in its Windows incarnation [Gpg4win](http://www.gpg4win.org/).
+
 
 ## Send a pull request
 
