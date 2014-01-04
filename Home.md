@@ -1,6 +1,6 @@
 ﻿Welcome to the [WinDirStat](https://windirstat.info) Wiki. It uses [Markdown](http://daringfireball.net/projects/markdown/) syntax, which is relatively simple ([cheat sheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)).
 
-# Contact - Kontakt - Контакт
+# Contact - Kontakt - контакт
 
 * You may write us on the following page in either English, German or Russian: [contact](https://windirstat.info/contact.html)
 * Ihr könnt uns auf der folgenden Webseite entweder auf Deutsch, Englisch oder Russisch schreiben: [Kontakt](https://windirstat.info/contact.html)
