@@ -32,8 +32,7 @@ Logo
 ====
 ![WinDirStat logo](https://bitbucket.org/windirstat/windirstat/raw/tip/common/logo_256px.png)
 
-The logo_ was generously designed and contributed to the project by Robin
-"tuqueque" Marín. Follow him on Twitter [@tuquequeorg](https://twitter.com/tuquequeorg).
+The [logo](https://windirstat.info/logo.html) was generously designed and contributed to the project by Robin "tuqueque" Marín. Follow him on Twitter [@tuquequeorg](https://twitter.com/tuquequeorg).
 
 Links
 =====
