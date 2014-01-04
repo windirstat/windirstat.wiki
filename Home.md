@@ -17,7 +17,7 @@ Pick from the topics below for more information:
 * [[Building]] WinDirStat from source code
 * [[Contribute Code]] changes to WinDirStat, make sure you keep in mind the requirements before contributing
 
-# WinDirStat alternatives
+# WinDirStat alternatives for other operating systems
 
 * [KDirStat](http://kdirstat.sourceforge.net/)
 * [Disk Inventory X](http://www.derlien.com/)
