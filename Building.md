@@ -95,6 +95,10 @@ Below is how this might look in screenshots:
 
 Voila! You now have a set of solutions and projects suitable to build the source code. Well, hopefully. If not, file an [[Issue]].
 
+### Generate the Visual Studio projects, including those for resource DLLs
+
+This is currently a manual step, but I'll fix this. In this case `premake4` needs to be invoked with the `--resources` command line switch.
+
 ## Go ahead and build the project
 
 * ![Visual Studio building the freshly generated project](images/Building/step_Build_1.png)
