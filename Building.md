@@ -112,8 +112,58 @@ If you have Visual Studio 2005, you have to fulfill the following requirements:
 * Install [this patch](http://www.microsoft.com/en-us/download/details.aspx?id=7524) ([KB929470](http://support.microsoft.com/kb/929470)) to run Visual Studio 2005 on Windows Vista, 7, 2008 Server and 2008 R2 Server.
 * Install [this patch](https://connect.microsoft.com/VisualStudio/Downloads/DownloadDetails.aspx?DownloadID=18623) ([KB949009](http://support.microsoft.com/kb/949009)) to get rid of a certain error condition concerning debug symbols
 * Fetch the latest updates via Windows Update and apply any other patches that may apply in your case.
-* more TBD
+* Microsoft® Windows® Software Development Kit for Windows 7 and .NET Framework 4 (from now on called **Windows 7 SP1 SDK** in this document).
 
-# More to be added later
+As far as I know (see Issue #31) Visual Studio 2008 Pro causes the same symptoms without the Windows 7 SP1 SDK (check two sections below).
 
-If you want to build the source code of WinDirStat, this is relatively straightforward for the released versions, as long as you have the required Visual Studio versions (Pro edition required) and SDKs installed. This section will describe the requirements and steps in details. The source bundles that accompany releases will, on the other hand, make building WinDirStat from source as easy as possible, if you follow the steps with the described tools.
+## If you receive an error
+
+Normally you'll receive an error if you forgot to install the Windows 7 SP1 SDK. Typically you will see one or multiple of these errors:
+
+    .\mainframe.h(212) : error C2065: 'ITaskbarList3' : undeclared identifier
+    .\mainframe.h(213) : error C2146: syntax error : missing ';' before identifier 'm_TaskbarButtonState'
+    .\mainframe.cpp(441) : error C2065: 'TBPF_INDETERMINATE' : undeclared identifier
+    .\mainframe.cpp(443) : error C2512: 'ATL::CComPtr' : no appropriate default constructor available
+
+* ![Visual Studio 2005 SP1 build error without Windows 7 SP1 SDK](images/Building/error_VS2005_1.png)
+
+So if you see those, make sure to install the Windows 7 SP1 SDK (see next section below).
+
+By the time you read this, I will hopefully have masked out the respective code sections with an `#ifdef` so that the build error would not occur by default. Still, if you don't have the Windows 7 SP1 SDK you will not be able to build WinDirStat feature-complete.
+
+## Installing the Windows 7 SP1 SDK
+
+On a Windows x64 (i.e. 64-bit) use the ISO `GRMSDKX_EN_DVD.iso` and on 32-bit Windows use `GRMSDK_EN_DVD.iso` or the web installer. You can use the download links below:
+
+* [Microsoft Windows SDK for Windows 7 and .NET Framework 4 (ISO)](http://www.microsoft.com/en-us/download/details.aspx?id=8442)
+* [Microsoft Windows SDK for Windows 7 and .NET Framework 4](http://www.microsoft.com/en-us/download/details.aspx?id=8279)
+
+### With the ISO for x64 the steps look like this:
+
+Just read the information and use `Next`:
+
+![Windows 7 SP1 SDK step 1](images/Building/step_SDK71_1.png)
+
+In the following step agree to the license terms and click `Next` again:
+
+![Windows 7 SP1 SDK step 1](images/Building/step_SDK71_2.png)
+
+Choose a location or use the given defaults and click `Next` again:
+
+![Windows 7 SP1 SDK step 1](images/Building/step_SDK71_3.png)
+
+Pick the components to install. I picked only the bare minimum necessary for our use case, but feel free to simply skip the selection and clicking `Next` immediately:
+
+![Windows 7 SP1 SDK step 1](images/Building/step_SDK71_4.png)
+
+The next wizard page informs you that you may bail out before installation commences. Click `Next` to continue the installation:
+
+![Windows 7 SP1 SDK step 1](images/Building/step_SDK71_5.png)
+
+The installation progress page is so beautiful you'll want to sit through it and sip on your coffee/tea/`getRandomBeverage()`. On my Windows 7 SP1 x64 VM it took less than two minutes.
+
+![Windows 7 SP1 SDK step 1](images/Building/step_SDK71_6.png)
+
+On the last page hit `Finish` if the installation succeeded and otherwise copy the error message to investigate what went wrong.
+
+![Windows 7 SP1 SDK step 1](images/Building/step_SDK71_7.png)
