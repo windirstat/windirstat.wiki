@@ -109,7 +109,9 @@ If you have Visual Studio 2005, you have to fulfill the following requirements:
 
 * Install Visual Studio 2005 Pro with at least C++ compilers (including x64 ones, if desired)
 * Install the service pack 1 for Visual Studio 2005 Pro
-* Install [this patch](https://connect.microsoft.com/VisualStudio/Downloads/DownloadDetails.aspx?DownloadID=18623) (KB949009) to get rid of a certain error condition concerning debug symbols
+* Install [this patch](http://www.microsoft.com/en-us/download/details.aspx?id=7524) ([KB929470](http://support.microsoft.com/kb/929470)) to run Visual Studio 2005 on Windows Vista, 7, 2008 Server and 2008 R2 Server.
+* Install [this patch](https://connect.microsoft.com/VisualStudio/Downloads/DownloadDetails.aspx?DownloadID=18623) ([KB949009](http://support.microsoft.com/kb/949009)) to get rid of a certain error condition concerning debug symbols
+* Fetch the latest updates via Windows Update and apply any other patches that may apply in your case.
 * more TBD
 
 # More to be added later
