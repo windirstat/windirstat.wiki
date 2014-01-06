@@ -103,7 +103,9 @@ This is currently a manual step, but I'll fix this. In this case `premake4` need
 
 * ![Visual Studio building the freshly generated project](images/Building/step_Build_1.png)
 
-# Remarks concerning Visual Studio 2005 (and possibly 2008)
+# Troubleshooting
+
+## Remarks concerning Visual Studio 2005 (and possibly 2008)
 
 If you have Visual Studio 2005, you have to fulfill the following requirements:
 
@@ -114,16 +116,42 @@ If you have Visual Studio 2005, you have to fulfill the following requirements:
 * Fetch the latest updates via Windows Update and apply any other patches that may apply in your case.
 * Microsoft® Windows® Software Development Kit for Windows 7 and .NET Framework 4 (from now on called **Windows 7 SP1 SDK** in this document).
 
-As far as I know (see Issue #31) Visual Studio 2008 Pro causes the same symptoms without the Windows 7 SP1 SDK (check two sections below).
+As far as I know (see Issue #31) Visual Studio 2008 Pro causes the same symptoms without the Windows 7 SP1 SDK (check a bit below).
 
-## If you receive an error
+### If you encounter an error from `rc.exe` (the resource compiler)
 
-Normally you'll receive an error if you forgot to install the Windows 7 SP1 SDK. Typically you will see one or multiple of these errors:
+You encounter an error like this:
 
-    .\mainframe.h(212) : error C2065: 'ITaskbarList3' : undeclared identifier
-    .\mainframe.h(213) : error C2146: syntax error : missing ';' before identifier 'm_TaskbarButtonState'
-    .\mainframe.cpp(441) : error C2065: 'TBPF_INDETERMINATE' : undeclared identifier
-    .\mainframe.cpp(443) : error C2512: 'ATL::CComPtr' : no appropriate default constructor available
+    Compiling resources...
+    fatal error RC1106: invalid option: -ologo
+    Project : error PRJ0002 : Error result 1 returned from 'C:\Program Files (x86)\Microsoft Visual Studio 8\VC\bin\rc.exe'.
+
+Whoopsie daisy. It's not the only one you may encounter with that version of the resource compiler, but it will be the first you get to see.
+
+The error indicates that the version of `rc.exe` you're using is too old. However, simply getting rid of `/nologo` on the command line won't cut it. The problem also affects other parts. Let's see what happens if we remove it:
+
+    Compiling resources...
+    .\windirstat.rc(32) : error RC2176 : old DIB in ..\common\WinDirStat.ico; pass it through SDKPAINT
+
+**Well, baste my steaming puddings!** Turns out the version is also too old to handle the new WinDirStat icon either. What to do?
+
+The only solution I have found so far is to overwrite the `rcdll.dll` and `rc.exe` that come with Visual Studio 2005 with the ones from the Windows 7 SP1 SDK (check a bit below). Theoretically also the Vista SDK might work, but since you'll need the Windows 7 SP1 SDK anyway to build a feature-complete WinDirStat, why not use those files from there?
+
+#### Steps required
+
+* Start Windows Explorer elevated (e.g. right-click and "Run as Administrator")
+* Pick the files `rc.exe` and `rcdll.dll` from `C:\Program Files\Microsoft SDKs\Windows\v7.1\Bin` (adjust to your specific installation of Windows, i.e. `%ProgramFiles%\Microsoft SDKs\Windows\v7.1\Bin`) and
+    * copy the two files to `C:\Program Files (x86)\Microsoft Visual Studio 8\VC\bin` (or `%ProgramFiles(x86)%\Microsoft Visual Studio 8\VC\bin` or `%ProgramFiles%\Microsoft Visual Studio 8\VC\bin` if the former doesn't exist)
+
+Try whether that fixed the compilation issue. If not, file a ticket.
+
+### If you encounter an error about `ITaskbarList3`
+
+Normally you'll encounter an error if you forgot to install the Windows 7 SP1 SDK but generated the project with the settings that assume availability of that SDK. Typically you will see one or multiple of these errors (line numbers may vary):
+
+    mainframe.h(212) : error C2065: 'ITaskbarList3' : undeclared identifier
+    mainframe.h(213) : error C2146: syntax error : missing ';' before identifier 'm_TaskbarButtonState'
+    mainframe.cpp(441) : error C2065: 'TBPF_INDETERMINATE' : undeclared identifier
 
 * ![Visual Studio 2005 SP1 build error without Windows 7 SP1 SDK](images/Building/error_VS2005_1.png)
 
@@ -131,7 +159,7 @@ So if you see those, make sure to install the Windows 7 SP1 SDK (see next sectio
 
 By the time you read this, I will hopefully have masked out the respective code sections with an `#ifdef` so that the build error would not occur by default. Still, if you don't have the Windows 7 SP1 SDK you will not be able to build WinDirStat feature-complete.
 
-## Installing the Windows 7 SP1 SDK
+### Installing the Windows 7 SP1 SDK
 
 On a Windows x64 (i.e. 64-bit) use the ISO `GRMSDKX_EN_DVD.iso` and on 32-bit Windows use `GRMSDK_EN_DVD.iso` or the web installer. You can use the download links below:
 
@@ -167,3 +195,7 @@ The installation progress page is so beautiful you'll want to sit through it and
 On the last page hit `Finish` if the installation succeeded and otherwise copy the error message to investigate what went wrong.
 
 ![Windows 7 SP1 SDK step 1](images/Building/step_SDK71_7.png)
+
+Microsoft Windows SDK v7.1
+Visual Studio Registration
+Windows SDK Configuration Tool
