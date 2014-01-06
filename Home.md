@@ -1,4 +1,4 @@
-﻿Welcome to the [WinDirStat](https://windirstat.info) Wiki. It uses [Markdown](http://daringfireball.net/projects/markdown/) syntax, which is relatively simple ([cheat sheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)).
+﻿Welcome to the [WinDirStat](https://windirstat.info) project Wiki. It uses [Markdown](http://daringfireball.net/projects/markdown/) syntax, which is relatively simple ([cheat sheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)).
 
 # Contact - Kontakt - контакт
 
