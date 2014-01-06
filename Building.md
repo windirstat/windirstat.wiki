@@ -99,6 +99,15 @@ Voila! You now have a set of solutions and projects suitable to build the source
 
 * ![Visual Studio building the freshly generated project](images/Building/step_Build_1.png)
 
+# Remarks concerning Visual Studio 2005 (and possibly 2008)
+
+If you have Visual Studio 2005, you have to fulfill the following requirements:
+
+* Install Visual Studio 2005 Pro with at least C++ compilers (including x64 ones, if desired)
+* Install the service pack 1 for Visual Studio 2005 Pro
+* Install [this patch](https://connect.microsoft.com/VisualStudio/Downloads/DownloadDetails.aspx?DownloadID=18623) (KB949009) to get rid of a certain error condition concerning debug symbols
+* more TBD
+
 # More to be added later
 
 If you want to build the source code of WinDirStat, this is relatively straightforward for the released versions, as long as you have the required Visual Studio versions (Pro edition required) and SDKs installed. This section will describe the requirements and steps in details. The source bundles that accompany releases will, on the other hand, make building WinDirStat from source as easy as possible, if you follow the steps with the described tools.
