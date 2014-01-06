@@ -179,7 +179,7 @@ On a Windows x64 (i.e. 64-bit) use the ISO `GRMSDKX_EN_DVD.iso` and on 32-bit Wi
 * [Microsoft Windows SDK for Windows 7 and .NET Framework 4 (ISO)](http://www.microsoft.com/en-us/download/details.aspx?id=8442)
 * [Microsoft Windows SDK for Windows 7 and .NET Framework 4](http://www.microsoft.com/en-us/download/details.aspx?id=8279)
 
-### With the ISO for x64 the steps look like this:
+#### With the ISO for x64 the steps look like this:
 
 Just read the information and use `Next`:
 
@@ -209,6 +209,18 @@ On the last page hit `Finish` if the installation succeeded and otherwise copy t
 
 ![Windows 7 SP1 SDK step 1](images/Building/step_SDK71_7.png)
 
-Microsoft Windows SDK v7.1
-Visual Studio Registration
-Windows SDK Configuration Tool
+#### Finalize installation by registering the SDK with Visual Studio 2005 (or 2008)
+
+From the start menu under "Programs" go via "Microsoft Windows SDK v7.1", "Visual Studio Registration" to "Windows SDK Configuration Tool" and you'll see this:
+
+![Windows 7 SP1 SDK step 1](images/Building/step_VSregistration_1.png)
+
+pick the appropriate SDK version (7.1 is the one we want) and click `Make current`:
+
+![Windows 7 SP1 SDK step 1](images/Building/step_VSregistration_2.png)
+
+upon success you should see this:
+
+![Windows 7 SP1 SDK step 1](images/Building/step_VSregistration_3.png)
+
+After completing those steps, WinDirStat should build just fine with Visual Studio 2005 and 2008.
