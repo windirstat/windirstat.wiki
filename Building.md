@@ -122,16 +122,20 @@ As far as I know (see Issue #31) Visual Studio 2008 Pro causes the same symptoms
 
 You encounter an error like this:
 
-    Compiling resources...
-    fatal error RC1106: invalid option: -ologo
-    Project : error PRJ0002 : Error result 1 returned from 'C:\Program Files (x86)\Microsoft Visual Studio 8\VC\bin\rc.exe'.
+```
+Compiling resources...
+fatal error RC1106: invalid option: -ologo
+Project : error PRJ0002 : Error result 1 returned from 'C:\Program Files (x86)\Microsoft Visual Studio 8\VC\bin\rc.exe'.
+```
 
 Whoopsie daisy. It's not the only one you may encounter with that version of the resource compiler, but it will be the first you get to see.
 
 The error indicates that the version of `rc.exe` you're using is too old. However, simply getting rid of `/nologo` on the command line won't cut it. The problem also affects other parts. Let's see what happens if we remove it:
 
-    Compiling resources...
-    .\windirstat.rc(32) : error RC2176 : old DIB in ..\common\WinDirStat.ico; pass it through SDKPAINT
+```
+Compiling resources...
+.\windirstat.rc(32) : error RC2176 : old DIB in ..\common\WinDirStat.ico; pass it through SDKPAINT
+```
 
 **Well, baste my steaming puddings!** Turns out the version is also too old to handle the new WinDirStat icon either. What to do?
 
@@ -145,13 +149,22 @@ The only solution I have found so far is to overwrite the `rcdll.dll` and `rc.ex
 
 Try whether that fixed the compilation issue. If not, file a ticket.
 
+### If you encounter a `LNK2019` concerning `_IsDebuggerPresent`
+
+```
+WDS_Lua_C.obj : error LNK2019: unresolved external symbol _IsDebuggerPresent referenced in function _win_traceA
+../build/wds32.exe : fatal error LNK1120: 1 unresolved externals
+```
+
 ### If you encounter an error about `ITaskbarList3`
 
 Normally you'll encounter an error if you forgot to install the Windows 7 SP1 SDK but generated the project with the settings that assume availability of that SDK. Typically you will see one or multiple of these errors (line numbers may vary):
 
-    mainframe.h(212) : error C2065: 'ITaskbarList3' : undeclared identifier
-    mainframe.h(213) : error C2146: syntax error : missing ';' before identifier 'm_TaskbarButtonState'
-    mainframe.cpp(441) : error C2065: 'TBPF_INDETERMINATE' : undeclared identifier
+```
+mainframe.h(212) : error C2065: 'ITaskbarList3' : undeclared identifier
+mainframe.h(213) : error C2146: syntax error : missing ';' before identifier 'm_TaskbarButtonState'
+mainframe.cpp(441) : error C2065: 'TBPF_INDETERMINATE' : undeclared identifier
+```
 
 * ![Visual Studio 2005 SP1 build error without Windows 7 SP1 SDK](images/Building/error_VS2005_1.png)
 
