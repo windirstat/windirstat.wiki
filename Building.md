@@ -95,9 +95,29 @@ Below is how this might look in screenshots:
 
 Voila! You now have a set of solutions and projects suitable to build the source code. Well, hopefully. If not, file an [[Issue]].
 
-### Generate the Visual Studio projects, including those for resource DLLs
+### Generate the Visual Studio projects (feature-complete, incl. resource DLLs)
 
-This is currently a manual step, but I'll fix this. In this case `premake4` needs to be invoked with the `--resources` command line switch.
+**Note:** This requires the Windows 7 SP1 SDK to be installed and registered for the VS 2005 and 2008 projects.
+
+Follow these steps:
+
+* Open a command prompt. E.g. by pressing `Win`+`R` and then entering `cmd` and hitting `Enter`.
+* Then change into the directory into which you cloned the source code in the previous step, e.g. `cd /d %USERPROFILE%\Documents\windirstat`.
+* Enter the following command `common\produce_vsprojects.cmd full` and hit `Enter`.
+
+This complements the `--sdk71 --resources` option when you use `premake4.exe` directly.
+
+### Generate the Visual Studio projects (resource DLLs, but not feature complete for VS 2005 and 2008)
+
+**Note:** This will simply not `#define SUPPORT_W7_TASKBAR=1` and thereby disable parts of the WinDirStat functionality. It's not vital for its functioning, but it's desirable. This only affects these older VS versions, though.
+
+Follow these steps:
+
+* Open a command prompt. E.g. by pressing `Win`+`R` and then entering `cmd` and hitting `Enter`.
+* Then change into the directory into which you cloned the source code in the previous step, e.g. `cd /d %USERPROFILE%\Documents\windirstat`.
+* Enter the following command `common\produce_vsprojects.cmd resources` and hit `Enter`.
+
+This complements the `--resources` option when you use `premake4.exe` directly.
 
 ## Go ahead and build the project
 
