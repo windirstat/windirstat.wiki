@@ -236,3 +236,8 @@ The fix is rather easy:
 * finish the registration
 * set it back to your locale
 * log off and back on
+
+Related issues:
+
+* http://blogs.msdn.com/b/windowssdk/archive/2008/10/06/how-to-get-the-winsdk-configuration-tool-to-work.aspx
+* http://blogs.msdn.com/b/windowssdk/archive/2009/08/07/using-the-win-7-sdk-build-environment-with-vs-2008.aspx
