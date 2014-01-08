@@ -14,7 +14,7 @@ In any case it's assumed that if you want to contribute code, you have a minimal
 
 * Visual Studio
     * It has to be the Pro edition or better
-    * Tested versions are VS 2005, 2010, 2012 and 2013 (all Pro editions)
+    * Tested versions are VS2005, 2010, 2012 and 2013 (all Pro editions)
 * A Mercurial client
 
 # Step by step instructions
@@ -29,19 +29,19 @@ This description uses Visual Studio 2013 for the screenshots and explanations, s
 
 Agree to the license agreement, then hit `Next`:
 
-![Welcome page of VS 2013 setup](images/Building/step_VS2013_1.png)
+![Welcome page of VS2013 setup](images/Building/step_VS2013_1.png)
 
 Select the components you want to install. You will **have to install** the Microsoft Foundation Classes for C++, also known as MFC.
 
-![Select components to install in VS 2013 setup](images/Building/step_VS2013_2.png)
+![Select components to install in VS2013 setup](images/Building/step_VS2013_2.png)
 
 Wait for the installation to finish:
 
-![Get a coffee while VS 2013 setup installs the product](images/Building/step_VS2013_3.png)
+![Get a coffee while VS2013 setup installs the product](images/Building/step_VS2013_3.png)
 
 And dismiss the final setup page, if successful:
 
-![VS 2013 setup final page](images/Building/step_VS2013_4.png)
+![VS2013 setup final page](images/Building/step_VS2013_4.png)
 
 ## Install TortoiseHg (or another Mercurial client)
 
@@ -97,7 +97,7 @@ Voila! You now have a set of solutions and projects suitable to build the source
 
 ### Generate the Visual Studio projects (feature-complete, incl. resource DLLs)
 
-**Note:** This requires the Windows 7 SP1 SDK to be installed and registered for the VS 2005 and 2008 projects.
+**Note:** This requires the Windows 7 SP1 SDK to be installed and registered for the VS2005 and 2008 projects.
 
 Follow these steps:
 
@@ -107,7 +107,7 @@ Follow these steps:
 
 This complements the `--sdk71 --resources` option when you use `premake4.exe` directly.
 
-### Generate the Visual Studio projects (resource DLLs, but not feature complete for VS 2005 and 2008)
+### Generate the Visual Studio projects (resource DLLs, but not feature complete for VS2005 and 2008)
 
 **Note:** This will simply not `#define SUPPORT_W7_TASKBAR=1` and thereby disable parts of the WinDirStat functionality. It's not vital for its functioning, but it's desirable. This only affects these older VS versions, though.
 
@@ -143,6 +143,8 @@ As far as I know (see Issue #31) Visual Studio 2008 Pro causes the same symptoms
 You encounter an error like this:
 
 ```
+#!text
+
 Compiling resources...
 fatal error RC1106: invalid option: -ologo
 Project : error PRJ0002 : Error result 1 returned from 'C:\Program Files (x86)\Microsoft Visual Studio 8\VC\bin\rc.exe'.
@@ -153,6 +155,8 @@ Whoopsie daisy. It's not the only one you may encounter with that version of the
 The error indicates that the version of `rc.exe` you're using is too old. However, simply getting rid of `/nologo` on the command line won't cut it. The problem also affects other parts. Let's see what happens if we remove it:
 
 ```
+#!text
+
 Compiling resources...
 .\windirstat.rc(32) : error RC2176 : old DIB in ..\common\WinDirStat.ico; pass it through SDKPAINT
 ```
@@ -172,15 +176,21 @@ Try whether that fixed the compilation issue. If not, file a ticket.
 ### If you encounter a `LNK2019` concerning `_IsDebuggerPresent`
 
 ```
+#!text
+
 WDS_Lua_C.obj : error LNK2019: unresolved external symbol _IsDebuggerPresent referenced in function _win_traceA
 ../build/wds32.exe : fatal error LNK1120: 1 unresolved externals
 ```
+
+That one can be resolved by integrating the Windows 7 SP1 SDK into VS2005 and 2008.
 
 ### If you encounter an error about `ITaskbarList3`
 
 Normally you'll encounter an error if you forgot to install the Windows 7 SP1 SDK but generated the project with the settings that assume availability of that SDK. Typically you will see one or multiple of these errors (line numbers may vary):
 
 ```
+#!text
+
 mainframe.h(212) : error C2065: 'ITaskbarList3' : undeclared identifier
 mainframe.h(213) : error C2146: syntax error : missing ';' before identifier 'm_TaskbarButtonState'
 mainframe.cpp(441) : error C2065: 'TBPF_INDETERMINATE' : undeclared identifier
@@ -263,3 +273,89 @@ Related issues:
 
 * http://blogs.msdn.com/b/windowssdk/archive/2008/10/06/how-to-get-the-winsdk-configuration-tool-to-work.aspx
 * http://blogs.msdn.com/b/windowssdk/archive/2009/08/07/using-the-win-7-sdk-build-environment-with-vs-2008.aspx
+
+### If you encounter a `LNK2019: unresolved external symbol "public: int __cdecl CListCtrl::GetColumnOrderArray(int *,__int64)"`
+
+This is a very very annoying bug. And it's inside the MFC that comes with VS2005. I'll see whether and when I can check other versions (such as specifically VS2008). VS2010 doesn't appear to have the issue.
+
+So we get `LNK2019: unresolved external symbol "public: int __cdecl CListCtrl::GetColumnOrderArray(int *,__int64)"` with a decorated name of `?GetColumnOrderArray@CListCtrl@@QEAAHPEAH_J@Z`. If we have a quick look into the `.def` files for `amd64` in VS2005 we find no such function.
+
+Here are all the closest matches I get to see:
+
+```
+#!text
+
+C:\Program Files (x86)\Microsoft Visual Studio 8\VC\atlmfc\src\mfc\amd64\mfc80.def
+    2325   ?GetColumnOrderArray@CListCtrl@@QEAAHPEAHH@Z @ 2566 NONAME
+C:\Program Files (x86)\Microsoft Visual Studio 8\VC\atlmfc\src\mfc\amd64\mfc80d.def
+    3304   ?GetColumnOrderArray@CListCtrl@@QEAAHPEAHH@Z @ 3545 NONAME
+C:\Program Files (x86)\Microsoft Visual Studio 8\VC\atlmfc\src\mfc\amd64\mfc80u.def
+    2316   ?GetColumnOrderArray@CListCtrl@@QEAAHPEAHH@Z @ 2557 NONAME
+C:\Program Files (x86)\Microsoft Visual Studio 8\VC\atlmfc\src\mfc\amd64\mfc80ud.def
+    3293   ?GetColumnOrderArray@CListCtrl@@QEAAHPEAHH@Z @ 3534 NONAME
+```
+
+Microsoft provides a tool named `undname` that can be used o undecorate the names. Let's compare `?GetColumnOrderArray@CListCtrl@@QEAAHPEAHH@Z` with `?GetColumnOrderArray@CListCtrl@@QEAAHPEAH_J@Z` then:
+
+```
+#!text
+
+C:\>undname ?GetColumnOrderArray@CListCtrl@@QEAAHPEAHH@Z
+Microsoft (R) C++ Name Undecorator
+Copyright (C) Microsoft Corporation. All rights reserved.
+
+Undecoration of :- "?GetColumnOrderArray@CListCtrl@@QEAAHPEAHH@Z"
+is :- "public: int __cdecl CListCtrl::GetColumnOrderArray(int * __ptr64,int) __ptr64"
+
+
+C:\>undname ?GetColumnOrderArray@CListCtrl@@QEAAHPEAH_J@Z
+Microsoft (R) C++ Name Undecorator
+Copyright (C) Microsoft Corporation. All rights reserved.
+
+Undecoration of :- "?GetColumnOrderArray@CListCtrl@@QEAAHPEAH_J@Z"
+is :- "public: int __cdecl CListCtrl::GetColumnOrderArray(int * __ptr64,__int64) __ptr64"
+```
+Oh brilliant. So the issue is the second parameter. Let's dig further.
+
+Looking for `GetColumnOrderArray` in the `atlmfc` subfolder underneath the VS2005 installation we find:
+
+```
+#!text
+
+C:\Program Files (x86)\Microsoft Visual Studio 8\VC\atlmfc\include\afxcmn.h
+     396  	BOOL GetColumnOrderArray(LPINT piArray, int iCount = -1);
+C:\Program Files (x86)\Microsoft Visual Studio 8\VC\atlmfc\src\mfc\winctrl6.cpp
+     192  BOOL CListCtrl::GetColumnOrderArray(LPINT piArray, int iCount /* = -1 */)
+```
+See the problem already? Hint as can be seen on [this Microsoft documentation page of "Windows Data Types"](http://msdn.microsoft.com/en-us/library/aa383751.aspx) `INT_PTR` is equivalent to `__int64` on 64bit Windows.
+
+
+```
+#!c++
+
+#if defined(_WIN64) 
+ typedef __int64 INT_PTR; 
+#else 
+ typedef int INT_PTR;
+#endif
+```
+
+Now, that was probably introduced with the Windows 7 SP1 SDK and I found no other way than to actually fix the declaration in `afxcmn.h` to match the definition from which the libs were built.
+
+That means we change the occurrence at line 396 in `afxcmn.h` to read:
+
+     396  	BOOL GetColumnOrderArray(LPINT piArray, int iCount = -1);
+
+And that's that.
+
+Note that there is a second part to this bugfix which is included in `windirstat.h`, but which you don't have to care about. If you are curious, though, it reads:
+
+```
+#!c++
+
+#if (_MFC_VER <=0x0800)
+#define GetColumnOrderArrayX(arr,ncol) GetColumnOrderArray((arr), (int)(ncol))
+#else
+#define GetColumnOrderArrayX GetColumnOrderArray
+#endif
+```
