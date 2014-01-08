@@ -347,7 +347,7 @@ That means we change the occurrence at line 396 in `afxcmn.h` to read:
 ```
 #!text
 
-     396  	BOOL GetColumnOrderArray(LPINT piArray, int iCount = -1);
+      	BOOL GetColumnOrderArray(LPINT piArray, int iCount = -1);
 ```
 
 And that's that.
