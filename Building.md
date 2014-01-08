@@ -351,15 +351,3 @@ That means we change the occurrence at line 396 in `afxcmn.h` to read:
 ```
 
 And that's that.
-
-Note that there is a second part to this bugfix which is included in `windirstat.h`, but which you don't have to care about. If you are curious, though, it reads:
-
-```
-#!c++
-
-#if (_MFC_VER <=0x0800)
-#define GetColumnOrderArrayX(arr,ncol) GetColumnOrderArray((arr), (int)(ncol))
-#else
-#define GetColumnOrderArrayX GetColumnOrderArray
-#endif
-```
