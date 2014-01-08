@@ -245,7 +245,9 @@ upon success you should see this:
 
 After completing those steps, WinDirStat should build just fine with Visual Studio 2005 and 2008.
 
-##### The registration fails with "Your system does not have Visual Studio 2005 or Visual Studio 2008 installed."
+If those steps fail, proceed to the next section for a known issue and how to troubleshoot it.
+
+#### The registration fails with "Your system does not have Visual Studio 2005 or Visual Studio 2008 installed."
 
 Turns out that the tool included even in the Windows 7 SP1 SDK is flaky at times. If it fails [when the system locale isn't English](http://blogs.msdn.com/b/windowssdk/archive/2009/08/21/windows-sdk-configuration-tool-may-report-an-error-when-os-display-format-is-not-english.aspx). It depends, I think, mostly on the decimal separator.
 
