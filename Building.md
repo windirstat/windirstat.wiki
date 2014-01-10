@@ -109,7 +109,7 @@ This complements the `--sdk71 --resources` option when you use `premake4.exe` di
 
 ### Generate the Visual Studio projects (resource DLLs, but not feature complete for VS2005 and 2008)
 
-**Note:** This will simply not `#define SUPPORT_W7_TASKBAR=1` and thereby disable parts of the WinDirStat functionality. It's not vital for its functioning, but it's desirable. This only affects these older VS versions, though.
+**Note:** This will simply `#define HAVE_WIN7_SDK=0` (checked in `stdafx.h`) and thereby disable parts of the WinDirStat functionality. It's not vital for its functioning, but it's desirable. This only affects these older VS versions, though.
 
 Follow these steps:
 
@@ -199,8 +199,6 @@ mainframe.cpp(441) : error C2065: 'TBPF_INDETERMINATE' : undeclared identifier
 * ![Visual Studio 2005 SP1 build error without Windows 7 SP1 SDK](images/Building/error_VS2005_1.png)
 
 So if you see those, make sure to install the Windows 7 SP1 SDK (see next section below).
-
-By the time you read this, I will hopefully have masked out the respective code sections with an `#ifdef` so that the build error would not occur by default. Still, if you don't have the Windows 7 SP1 SDK you will not be able to build WinDirStat feature-complete.
 
 ### Installing the Windows 7 SP1 SDK
 
