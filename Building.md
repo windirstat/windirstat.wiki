@@ -95,6 +95,8 @@ Below is how this might look in screenshots:
 
 Voila! You now have a set of solutions and projects suitable to build the source code. Well, hopefully. If not, file an [[Issue]].
 
+**Side-note:** the Visual C++ 2005 development solution and projects in the repository are created by using `common\produce_vsprojects.cmd --sdk71 2005`.
+
 ### Generate the Visual Studio projects (feature-complete, incl. resource DLLs)
 
 **Note:** This requires the Windows 7 SP1 SDK to be installed and registered for the VS2005 and 2008 projects.
@@ -103,7 +105,7 @@ Follow these steps:
 
 * Open a command prompt. E.g. by pressing `Win`+`R` and then entering `cmd` and hitting `Enter`.
 * Then change into the directory into which you cloned the source code in the previous step, e.g. `cd /d %USERPROFILE%\Documents\windirstat`.
-* Enter the following command `common\produce_vsprojects.cmd full` and hit `Enter`.
+* Enter the following command `common\produce_vsprojects.cmd --full` and hit `Enter`.
 
 This complements the `--sdk71 --resources` option when you use `premake4.exe` directly.
 
@@ -115,7 +117,7 @@ Follow these steps:
 
 * Open a command prompt. E.g. by pressing `Win`+`R` and then entering `cmd` and hitting `Enter`.
 * Then change into the directory into which you cloned the source code in the previous step, e.g. `cd /d %USERPROFILE%\Documents\windirstat`.
-* Enter the following command `common\produce_vsprojects.cmd resources` and hit `Enter`.
+* Enter the following command `common\produce_vsprojects.cmd --resources` and hit `Enter`.
 
 This complements the `--resources` option when you use `premake4.exe` directly.
 
