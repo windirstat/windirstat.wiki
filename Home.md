@@ -4,7 +4,7 @@
 
 * You may write us on the following page in either English, German or Russian: [contact](https://windirstat.info/contact.html)
 * Ihr könnt uns auf der folgenden Webseite entweder auf Deutsch, Englisch oder Russisch schreiben: [Kontakt](https://windirstat.info/contact.html)
-* Пишите нам на этом вебсайте на русском, на английском или на немецком: [контакт](https://windirstat.info/contact.html) - **Указание:** я давно изучал русский язык, в школе. Но как писал это уже давно, поэтому может быть чтобы не все понимаю и наверно тоже не пишу бес ошыбок. Посмотрим.
+* Пишите нам на этом вебсайте на русском, на английском или на немецком: [контакт](https://windirstat.info/contact.html) - **Указание:** я давно изучал русский язык, в школе. Я написал это уже давно, так что может быть, что я не все понимаю и вероятно пишу не без ошибок. Посмотрим.
 
 # Contribute to this Wiki
 
