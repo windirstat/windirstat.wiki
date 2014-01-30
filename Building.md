@@ -78,7 +78,7 @@ Of course you may also instead fork to your own Bitbucket repository and then us
 
 ## Generate the Visual Studio projects
 
-WinDirStat currently employs [`premake4-stable`](https://bitbucket.org/premake/premake-stable) for consistent generation of the projects from a template (`premake4.lua` in the root of the working copy). A script eases the steps required by simply creating all possible projects.
+WinDirStat currently employs [`windirstat/premake-stable`](https://bitbucket.org/windirstat/premake-stable), a fork of [`premake/premake-stable`](https://bitbucket.org/premake/premake-stable), for consistent generation of the projects from a template (`premake4.lua` in the root of the working copy). A script eases the steps required by simply creating all possible projects.
 
 Follow these steps:
 
