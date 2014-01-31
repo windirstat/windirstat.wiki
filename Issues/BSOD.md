@@ -14,7 +14,7 @@ But beware. There are a myriad of possibilities how the details on the BSOD actu
 
 Good you asked. A BSOD is a panic reaction of the Windows kernel to some unforeseen problem situation. As annoying as BSODs seem, they're the **lesser evil**. Really.
 
-The BSOD means that something is really f***ed up beyond all repair, the Windows kernel noticed it and pulls the plug. The alternative would be that Windows swallows the *fatal* issue, continues to "work", continues to corrupt the files and disks you are working on and gives up when the last thread in the security net bursts. You see now why the BSOD is the **lesser evil**?
+The BSOD means that something is really f\*\*\*ed up beyond all repair, the Windows kernel noticed it and pulls the plug. The alternative would be that Windows swallows the *fatal* issue, continues to "work", continues to corrupt the files and disks you are working on and gives up when the last thread in the security net bursts. You see now why the BSOD is the **lesser evil**?
 
 But let's dig into a few technical details, although I'll try to keep it in layman's terms as much as possible.
 
