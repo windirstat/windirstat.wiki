@@ -1,5 +1,7 @@
 ﻿# WinDirStat caused a blue-screen!!!
 
+**Hint:** no it didn't. It may have *triggered* it, but it didn't *cause* it. Big difference. Read on for the technical view on things and learn how you might be able to figure out the real culprit.
+
 This page is about WinDirStat and how it relates to **blue-screens**, also referred to as **blue-screen** of death or **BSOD**. This is how one might look:
 
 ![BSOD with DRIVER_IRQL_NOT_LESS_OR_EQUAL](../images/Issues/bsod.png)
