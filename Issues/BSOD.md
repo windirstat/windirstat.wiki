@@ -2,7 +2,9 @@
 
 This page is about WinDirStat and how it relates to **blue-screens**, also referred to as **blue-screen** of death or **BSOD**. This is how one might look:
 
-But beware. There are a myriad of possibilities how the details on the BSOD actually look. Luckily BSODs are getting a lot rarer since Windows XP SP2, but even rarer since Windows Vista and 7.
+![BSOD with DRIVER_IRQL_NOT_LESS_OR_EQUAL](images/Issues/bsod.png)
+
+But beware. There are a myriad of possibilities how the details on the BSOD actually look, although there are only a few dozen bug-check codes (`DRIVER_IRQL_NOT_LESS_OR_EQUAL`). Luckily BSODs are getting a lot rarer since Windows XP SP2, but even rarer since Windows Vista and 7.
 
 **Note:** I'll keep this whole page limited to a discussion of (NT-based) Windows, its kernel and how BSODs are caused. I'll also leave aside certain loopholes that exist in the explanation, because the point is to *explain* why WinDirStat cannot cause a BSOD and *not* to give a comprehensive overview of kernel mode programming, programming in general, exploits in particular ... you get the picture.
 
