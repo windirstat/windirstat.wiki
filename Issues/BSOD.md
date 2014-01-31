@@ -25,3 +25,5 @@ Windows divides its operation into two modes: **kernel mode** (KM) and **user mo
 Software in kernel mode is the kernel itself, its components and kernel-mode drivers such as those Microsoft deploys along with Windows and those you install to support your supercool graphics card, USB mouse, sound card or even anti-something program.
 
 **Note:** When I write of drivers from this point on, I am referring to **kernel mode drivers**, because - you have guessed it - there are also user mode drivers which have the same restrictions as any user mode software, though.
+
+Work in progress
