@@ -2,7 +2,7 @@
 
 This page is about WinDirStat and how it relates to **blue-screens**, also referred to as **blue-screen** of death or **BSOD**. This is how one might look:
 
-![BSOD with DRIVER_IRQL_NOT_LESS_OR_EQUAL](images/Issues/bsod.png)
+![BSOD with DRIVER_IRQL_NOT_LESS_OR_EQUAL](../images/Issues/bsod.png)
 
 But beware. There are a myriad of possibilities how the details on the BSOD actually look, although there are only a few dozen bug-check codes (`DRIVER_IRQL_NOT_LESS_OR_EQUAL`). Luckily BSODs are getting a lot rarer since Windows XP SP2, but even rarer since Windows Vista and 7.
 
