@@ -18,10 +18,10 @@ The Bitbucket Wikis are also repositories, so you can clone them and should be a
 
 Pick from the topics below for more information:
 
-* [[Building]] WinDirStat from source code
 * Report an [[Issue]] you encountered.
-* [[Contribute Code]] changes to WinDirStat, make sure you keep in mind the requirements before contributing
 * [[Contribute Translation]]
+* [[Contribute Code]] changes to WinDirStat, make sure you keep in mind the requirements before contributing
+* [[Building]] WinDirStat from source code
 
 # WinDirStat alternatives for other operating systems
 
