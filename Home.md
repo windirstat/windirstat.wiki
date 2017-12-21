@@ -25,18 +25,25 @@ Pick from the topics below for more information:
 
 # WinDirStat alternatives for other operating systems
 
-* [KDirStat](http://kdirstat.sourceforge.net/) (Linux and virtually any \*nix that runs KDE/X11)
+* [QDirStat](https://github.com/shundhammer/qdirstat) (successor of KDirStat)
+  * [KDirStat](http://kdirstat.sourceforge.net/) (Linux and virtually any \*nix that runs KDE/X11)
 * [Disk Inventory X](http://www.derlien.com/) (OS X)
 * [GrandPerspective](http://grandperspectiv.sourceforge.net/) (OS X)
 
-Logo
-====
+## KDirStat / QDirStat
+
+WinDirStat was not a fork of WinDirStat in any stricter sense of the word, but KDirStat inspired Bernhard (the original author of WinDirStat) to write WinDirStat and several decisions of the GUI design as well as internals have been inspired by KDirStat as well. So in spirit this _is_ a fork of KDirStat.
+
+So to all of you who may be thinking KDirStat is a ripoff of WinDirStat: nothing could be further from the truth. If anything, WinDirStat is a ripoff of KDirStat and SequoiaView - the very first program I'm aware of that used treemaps to visualize disk space usage. So our sincerest gratitude goes to Stefan Hundhammer, the author of KDirStat. And by the way, the about dialog of WinDirStat has said so from version 1.
+
+# Logo
+
 ![WinDirStat logo](https://bitbucket.org/windirstat/windirstat/raw/tip/common/logo_256px.png)
 
 The [logo](https://windirstat.info/logo.html) was generously designed and contributed to the project by Robin "tuqueque" Marín. Follow him on Twitter [@tuquequeorg](https://twitter.com/tuquequeorg).
 
-Links
-=====
+# Links
+
 We currently have:
 
 * a [website](https://windirstat.info/)
