@@ -142,4 +142,4 @@ There is a handful of user mode processes which are deemed critical. The session
 
 So here the cause of the blue-screen is the unexpected *absence* of these critical processes.
 
-So there are exceptions to the above explanation, but for all practical purposes we can state: **user mode processes can *cause* blue-screens**.
+So there are exceptions to the above explanation, but for all practical purposes we can state: **user mode processes can't *cause* blue-screens**.
