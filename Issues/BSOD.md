@@ -39,11 +39,11 @@ When you access a file such as `C:\Windows\explorer.exe` a lot is going on inter
 So what is involved in accessing a file?
 
 * a disk, e.g. a hard drive or a USB key
-  * ... and a driver to access the disk
+    * ... and a driver to access the disk
 * partitions (sometimes also known as volumes)
-  * ... and a driver to make the volume available as a (software) device
+    * ... and a driver to make the volume available as a (software) device
 * a file system
-  * ... and a file system driver to understand said file system and translate your request to open a file of a given name into whatever is needed to read the file's contents
+    * ... and a file system driver to understand said file system and translate your request to open a file of a given name into whatever is needed to read the file's contents
 * the Windows kernel, as that is what allows the drivers to run and interact with each other, user mode and hardware devices
 * the Windows (Win32) subsystem
 
@@ -60,17 +60,17 @@ Any of these drivers can be faulty. And especially Anti-Malware file system filt
 Our list from above therefore looks more like this:
 
 * a disk, e.g. a hard drive or a USB key
-  * ... and a driver to access the disk
+    * ... and a driver to access the disk
 * partitions (sometimes also known as volumes)
-  * ... and a driver to make the volume available as a (software) device
+    * ... and a driver to make the volume available as a (software) device
 * a file system
-  * ... and a file system driver to understand said file system and translate your request to open a file of a given name into whatever is needed to read the file's contents
-  * Filter Manager (`fltmgr.sys`, a driver included since XP and backported to Windows 2000 with certain update packages)
-    * Your Anti-Malware solution (`MpFilter` when using Microsoft's solution)
-    * Your online defragmentation solution
-    * Your backup solution
-    * Your sandbox solution
-  * Legacy file system filter drivers (soon to be phased out of Windows 10, likely in 1803)
+    * ... and a file system driver to understand said file system and translate your request to open a file of a given name into whatever is needed to read the file's contents
+    * Filter Manager (`fltmgr.sys`, a driver included since XP and backported to Windows 2000 with certain update packages)
+        * Your Anti-Malware solution (`MpFilter` when using Microsoft's solution)
+        * Your online defragmentation solution
+        * Your backup solution
+        * Your sandbox solution
+    * Legacy file system filter drivers (soon to be phased out of Windows 10, likely in 1803)
 * the Windows kernel, as that is what allows the drivers to run and interact with each other, user mode and hardware devices
 * the Windows (Win32) subsystem
 

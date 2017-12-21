@@ -26,7 +26,7 @@ Pick from the topics below for more information:
 # WinDirStat alternatives for other operating systems
 
 * [QDirStat](https://github.com/shundhammer/qdirstat) (successor of KDirStat)
-  * [KDirStat](http://kdirstat.sourceforge.net/) (Linux and virtually any \*nix that runs KDE/X11)
+    * [KDirStat](http://kdirstat.sourceforge.net/) (Linux and virtually any \*nix that runs KDE/X11)
 * [Disk Inventory X](http://www.derlien.com/) (OS X)
 * [GrandPerspective](http://grandperspectiv.sourceforge.net/) (OS X)
 
