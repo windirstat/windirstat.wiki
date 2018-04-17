@@ -10,6 +10,7 @@ In brief the process is as follows:
     * If you happen to work on Windows 7 or newer, there's always the "Snipping Tool" (`SnippingTool.exe`) which you can use to include screenshots of issues you encounter. Please be mindful of what you share, as our issue tracker is public!  
     ![Snipping Tool on Windows 10](images/Issues/SnippingTool.png)
 3. File an issue in our [issue tracker](//windirstat/windirstat/issues/new) either after logging in with your Bitbucket account or anonymously.
+    * Include some basic information from the summary page of `msinfo32.exe`.
     * If you are logged in, you will receive notifications whenever someone works on the ticket. It will also allow two-way communication, in case more information is required - even though you have read Simon's article and followed his advice, of course ;)
 
 You believe WinDirStat caused a blue-screen (system crash) on your computer? [This might help](Issues/BSOD) shed light on the issue. And by the way, it didn't. Promised!
