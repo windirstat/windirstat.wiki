@@ -5,8 +5,10 @@ In brief the process is as follows:
 1. *Please* read Simon Tatham's excellent article [How to Report Bugs Effectively](Issues/How_to_Report_Bugs_Effectively)
     * Pretty please! Pretty please with sugar-coating and a cherry on top. Really, *please* do it. It will benefit you *and* me and save frustration and lifetime at both ends.
 2. Try to reproduce the observed behavior yourself and record the steps.
-    * If you happen to work on Windows 10 there is a dedicated tool that can help recording these steps, aptly named "Steps Recorder" (`psr.exe`). Not sure if it's also available on Windows 8 and 8.1. Try it out. ![Steps Recorder on Windows 10](images/Issues/StepsRecorder.png)
-    * If you happen to work on Windows 7 or newer, there's always the "Snipping Tool" (`SnippingTool.exe`) which you can use to include screenshots of issues you encounter. Please be mindful of what you share, as our issue tracker is public! ![Snipping Tool on Windows 10](images/Issues/SnippingTool.png)
+    * If you happen to work on Windows 10 there is a dedicated tool that can help recording these steps, aptly named "Steps Recorder" (`psr.exe`). Not sure if it's also available on Windows 8 and 8.1. Try it out.  
+    ![Steps Recorder on Windows 10](images/Issues/StepsRecorder.png)
+    * If you happen to work on Windows 7 or newer, there's always the "Snipping Tool" (`SnippingTool.exe`) which you can use to include screenshots of issues you encounter. Please be mindful of what you share, as our issue tracker is public!  
+    ![Snipping Tool on Windows 10](images/Issues/SnippingTool.png)
 3. File an issue in our [issue tracker](//windirstat/windirstat/issues/new) either after logging in with your Bitbucket account or anonymously.
     * If you are logged in, you will receive notifications whenever someone works on the ticket. It will also allow two-way communication, in case more information is required - even though you have read Simon's article and followed his advice, of course ;)
 
