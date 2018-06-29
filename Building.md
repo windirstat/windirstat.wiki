@@ -45,9 +45,9 @@ And dismiss the final setup page, if successful:
 
 ## Install TortoiseHg (or another Mercurial client)
 
-For this description we'll install [TortoiseHg](http://tortoisehg.bitbucket.org/), but in general any Mercurial client will do. And if you feel happy using some foreign tool to get the code and commit, that's fine too. Just keep in mind that for example the Git/Hg tools rely on a local repository of the native type you cloned from. I found that this local repository *must* be kept archived, because any new clone will be "unrelated" and therefore the mappings between the two version control systems will break.
+For this description we'll install [TortoiseHg](https://tortoisehg.bitbucket.io/), but in general any Mercurial client will do. And if you feel happy using some foreign tool to get the code and commit, that's fine too. Just keep in mind that for example the Git/Hg tools rely on a local repository of the native type you cloned from. I found that this local repository *must* be kept archived, because any new clone will be "unrelated" and therefore the mappings between the two version control systems will break.
 
-Simply start the setup process by double-clicking the `.msi` you downloaded from the [TortoiseHg website](http://tortoisehg.bitbucket.org/):
+Simply start the setup process by double-clicking the `.msi` you downloaded from the [TortoiseHg website](https://tortoisehg.bitbucket.io/):
 
 ![Welcome page of the TortoiseHg setup](images/Building/step_Hg_1.png)
 
