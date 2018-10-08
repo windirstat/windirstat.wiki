@@ -14,8 +14,10 @@ In any case it's assumed that if you want to contribute code, you have a minimal
 
 * Visual Studio
     * It has to be the Pro edition or better
-    * Tested versions are VS2005, 2010, 2012 and 2013 (all Pro editions)
-* A Mercurial client
+    * Tested versions are Visual C++ 2005, 2010, 2012, 2013, 2015 and 2017 (all Pro editions)
+        - Note that these versions were tested at different times, so it's possible some defects have crept into the code base that will affect only a particular version of Visual Studio.
+        - **Attention:** in case of Visual C++ 2005 use [a fully patched installation](setup-vs2005/Home) (article with _detailed_ explanations and screenshots) with Windows 7.1 SDK embedded.
+* A Mercurial client, I prefer TortoiseHg
 
 # Step by step instructions
 
@@ -84,7 +86,7 @@ Follow these steps:
 
 * Open a command prompt. E.g. by pressing `Win`+`R` and then entering `cmd` and hitting `Enter`.
 * Then change into the directory into which you cloned the source code in the previous step, e.g. `cd /d %USERPROFILE%\Documents\windirstat`.
-* Enter the following command `common\produce_vsprojects.cmd` and hit `Enter`.
+* Enter the following command `common\produce_vsprojects.cmd --dev` and hit `Enter`.
 
 Below is how this might look in screenshots:
 
@@ -99,7 +101,7 @@ Voila! You now have a set of solutions and projects suitable to build the source
 
 ### Generate the Visual Studio projects (feature-complete, incl. resource DLLs)
 
-**Note:** This requires the Windows 7 SP1 SDK to be installed and registered for the VS2005 and 2008 projects.
+**Note:** This requires the Windows 7 SP1 SDK to be installed and registered for the VS2005 and 2008 projects. For VS2005 [this article](setup-vs2005/Home) will be of help.
 
 Follow these steps:
 
