@@ -312,7 +312,7 @@ However, I also placed a `Slipstream.txt` at the root of `%CD%\slipstreamed`, li
 
 ### Create slipstreamed DVD image
 
-Personally I use my very own [`buildiso.cmd`](https://bitbucket.org/assarbad/scripts/src/default/generate-visual-studio-iso/) along with `oscdimg.exe` from the Windows ADK to create a DVD image.
+Personally I use my very own [`buildiso.cmd`](https://github.com/assarbad/scripts/tree/master/generate-visual-studio-iso) along with `oscdimg.exe` from the Windows ADK to create a DVD image.
 
     buildiso.cmd <LABEL> <DIRECTORY>
 

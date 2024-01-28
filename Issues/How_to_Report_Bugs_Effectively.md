@@ -135,4 +135,4 @@ You may copy and use the text under the terms of the [OpenContent Licence](http:
 
 ---
 
-[Oliver](https://assarbad.net) adopted the [original HTML version](http://www.chiark.greenend.org.uk/~sgtatham/bugs.html) for WinDirStat project Wiki to MarkDown format on 2014-01-04. The contents are otherwise identical. Formatting has been retained as much as possible.
+[Oliver](https://assarbad.net) adopted the [original HTML version](https://www.chiark.greenend.org.uk/~sgtatham/bugs.html) for WinDirStat project Wiki to MarkDown format on 2014-01-04. The contents are otherwise identical. Formatting has been retained as much as possible.

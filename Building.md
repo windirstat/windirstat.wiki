@@ -6,9 +6,9 @@
 
 In any case it's assumed that if you want to contribute code, you have a minimal understanding of the tools a developer normally uses and have worked with Visual Studio.
 
-**Note:** I cannot provide installation support for the prerequisites or support if you fail in one of these steps. Feel free to file a ticket on the [issue tracker](https://bitbucket.org/windirstat/windirstat/issues) if you have done your "homework" and feel this may be caused by faulty project settings or so.
+**Note:** I cannot provide installation support for the prerequisites or support if you fail in one of these steps. Feel free to file a ticket on the [issue tracker](https://github.com/windirstat/windirstat/issues) if you have done your "homework" and feel this may be caused by faulty project settings or so.
 
-**Also note** that I am not including more than a few screenshots and brief descriptions here. If you need more guidance concerning Mercurial, refer to [hginit.com](hginit.com) an excellent tutorial on the matter. For more details I refer you to the book *Mercurial: A Definitive Guide* which can also [be downloaded and read here](http://hgbook.red-bean.com/).
+**Also note** that I am not including more than a few screenshots and brief descriptions here. If you need more guidance concerning Mercurial, refer to [hginit.com](hginit.com) an excellent tutorial on the matter. For more details I refer you to the book *Mercurial: A Definitive Guide* which can also [be downloaded and read here](https://hgbook.red-bean.com/).
 
 # Prerequisites
 
@@ -73,14 +73,14 @@ The dialog will close automatically if the cloning succeeds. Should it fail (e.g
 
 ### Relevant repository URLs:
 
-* `https://bitbucket.org/windirstat/windirstat`
-* `ssh://hg@bitbucket.org/windirstat/windirstat` (requires a Bitucket account)
+* `https://github.com/windirstat/windirstat.git`
+* `git@github.com:windirstat/windirstat.git` (requires a GitHub account)
 
-Of course you may also instead fork to your own Bitbucket repository and then use its URLs instead.
+Of course you may also instead fork to your own repository and then use its URLs instead.
 
 ## Generate the Visual Studio projects
 
-WinDirStat currently employs [`windirstat/premake-stable`](https://bitbucket.org/windirstat/premake-stable), a fork of [`premake/premake-stable`](https://bitbucket.org/premake/premake-stable), for consistent generation of the projects from a template (`premake4.lua` in the root of the working copy). A script eases the steps required by simply creating all possible projects.
+WinDirStat currently employs [`windirstat/windirstat/premake-4.x-stable`](https://github.com/windirstat/premake-4.x-stable), a fork of [`premake/premake-4.x`](https://github.com/premake/premake-4.x), for consistent generation of the projects from a template (`premake4.lua` in the root of the working copy). A script eases the steps required by simply creating all possible projects.
 
 Follow these steps:
 
@@ -134,9 +134,9 @@ This complements the `--resources` option when you use `premake4.exe` directly.
 If you have Visual Studio 2005, you have to fulfill the following requirements:
 
 * Install Visual Studio 2005 Pro with at least C++ compilers (including x64 ones, if desired)
-* Install the Service Pack 1 for Visual Studio 2005 Pro ([KB929697](http://support.microsoft.com/kb/929697)), which is apparently no longer offered for download from Microsoft
-* Install [this patch](http://www.microsoft.com/en-us/download/details.aspx?id=7524) ([KB929470](http://support.microsoft.com/kb/929470)) to run Visual Studio 2005 on Windows Vista, 7, 2008 Server and 2008 R2 Server.
-* Install [this patch](https://connect.microsoft.com/VisualStudio/Downloads/DownloadDetails.aspx?DownloadID=18623) ([KB949009](http://support.microsoft.com/kb/949009)) to get rid of a certain error condition concerning debug symbols
+* Install the Service Pack 1 for Visual Studio 2005 Pro ([KB929697](https://support.microsoft.com/kb/929697)), which is apparently no longer offered for download from Microsoft
+* Install [this patch](https://www.microsoft.com/en-us/download/details.aspx?id=7524) ([KB929470](https://support.microsoft.com/kb/929470)) to run Visual Studio 2005 on Windows Vista, 7, 2008 Server and 2008 R2 Server.
+* Install [this patch](https://connect.microsoft.com/VisualStudio/Downloads/DownloadDetails.aspx?DownloadID=18623) ([KB949009](https://support.microsoft.com/kb/949009)) to get rid of a certain error condition concerning debug symbols
 * Fetch the latest updates via Windows Update and apply any other patches that may apply in your case.
 * Microsoft® Windows® Software Development Kit for Windows 7 and .NET Framework 4 (from now on called **Windows 7 SP1 SDK** in this document).
 
@@ -208,8 +208,8 @@ So if you see those, make sure to install the Windows 7 SP1 SDK (see next sectio
 
 On a Windows x64 (i.e. 64-bit) use the ISO `GRMSDKX_EN_DVD.iso` and on 32-bit Windows use `GRMSDK_EN_DVD.iso` or the web installer. You can use the download links below:
 
-* [Microsoft Windows SDK for Windows 7 and .NET Framework 4 (ISO)](http://www.microsoft.com/en-us/download/details.aspx?id=8442)
-* [Microsoft Windows SDK for Windows 7 and .NET Framework 4](http://www.microsoft.com/en-us/download/details.aspx?id=8279)
+* [Microsoft Windows SDK for Windows 7 and .NET Framework 4 (ISO)](https://www.microsoft.com/en-us/download/details.aspx?id=8442)
+* [Microsoft Windows SDK for Windows 7 and .NET Framework 4](https://www.microsoft.com/en-us/download/details.aspx?id=8279)
 
 #### With the ISO for x64 the steps look like this:
 
@@ -261,7 +261,7 @@ If those steps fail, proceed to the next section for a known issue and how to tr
 
 #### The registration fails with "Your system does not have Visual Studio 2005 or Visual Studio 2008 installed."
 
-Turns out that the tool included even in the Windows 7 SP1 SDK is flaky at times. If it fails [when the system locale isn't English](http://blogs.msdn.com/b/windowssdk/archive/2009/08/21/windows-sdk-configuration-tool-may-report-an-error-when-os-display-format-is-not-english.aspx). It depends, I think, mostly on the decimal separator.
+Turns out that the tool included even in the Windows 7 SP1 SDK is flaky at times. If it fails [when the system locale isn't English](https://blogs.msdn.com/b/windowssdk/archive/2009/08/21/windows-sdk-configuration-tool-may-report-an-error-when-os-display-format-is-not-english.aspx). It depends, I think, mostly on the decimal separator.
 
 The fix is rather easy:
 
@@ -273,8 +273,8 @@ The fix is rather easy:
 
 Related issues:
 
-* http://blogs.msdn.com/b/windowssdk/archive/2008/10/06/how-to-get-the-winsdk-configuration-tool-to-work.aspx
-* http://blogs.msdn.com/b/windowssdk/archive/2009/08/07/using-the-win-7-sdk-build-environment-with-vs-2008.aspx
+* https://blogs.msdn.com/b/windowssdk/archive/2008/10/06/how-to-get-the-winsdk-configuration-tool-to-work.aspx
+* https://blogs.msdn.com/b/windowssdk/archive/2009/08/07/using-the-win-7-sdk-build-environment-with-vs-2008.aspx
 
 ### If you encounter a `LNK2019: unresolved external symbol "public: int __cdecl CListCtrl::GetColumnOrderArray(int *,__int64)"`
 
@@ -329,7 +329,7 @@ C:\Program Files (x86)\Microsoft Visual Studio 8\VC\atlmfc\include\afxcmn.h
 C:\Program Files (x86)\Microsoft Visual Studio 8\VC\atlmfc\src\mfc\winctrl6.cpp
      192  BOOL CListCtrl::GetColumnOrderArray(LPINT piArray, int iCount /* = -1 */)
 ```
-See the problem already? Hint as can be seen on [this Microsoft documentation page of "Windows Data Types"](http://msdn.microsoft.com/en-us/library/aa383751.aspx) `INT_PTR` is equivalent to `__int64` on 64bit Windows.
+See the problem already? Hint as can be seen on [this Microsoft documentation page of "Windows Data Types"](https://msdn.microsoft.com/en-us/library/aa383751.aspx) `INT_PTR` is equivalent to `__int64` on 64bit Windows.
 
 
 ```
