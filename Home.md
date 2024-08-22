@@ -32,7 +32,7 @@ Pick from the topics below for more information:
 
 ## KDirStat / QDirStat
 
-KDirStat was not a fork of WinDirStat in any stricter sense of the word, but KDirStat inspired Bernhard (the original author of WinDirStat) to write WinDirStat and several decisions of the GUI design as well as internals have been inspired by KDirStat as well. So in spirit this _is_ a fork of KDirStat.
+WinDirStat was not a fork of KDirStat in any stricter sense of the word, but KDirStat inspired Bernhard (the original author of WinDirStat) to write WinDirStat and several decisions of the GUI design as well as internals have been inspired by KDirStat as well. So in spirit this _is_ a fork of KDirStat.
 
 So to all of you who may be thinking KDirStat is a ripoff of WinDirStat: nothing could be further from the truth. If anything, WinDirStat is a ripoff of KDirStat and SequoiaView - the very first program I'm aware of that used treemaps to visualize disk space usage. So our sincerest gratitude goes to Stefan Hundhammer, the author of KDirStat. And by the way, the about dialog of WinDirStat has said so from version 1.
 
