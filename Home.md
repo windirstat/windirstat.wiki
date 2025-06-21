@@ -25,12 +25,6 @@ Pick from the topics below for more information:
 * [Disk Inventory X](http://www.derlien.com/) (OS X)
 * [GrandPerspective](https://grandperspectiv.sourceforge.net/) (OS X)
 
-# Logo
-
-![WinDirStat logo](https://github.com/5c0715fc-2095-4163-9c31-12b6d7fab76e)
-
-The [logo](https://windirstat.net/logo.html) was generously designed and contributed to the project by Robin "tuqueque" Marín. Follow him on Twitter [@tuquequeorg](https://twitter.com/tuquequeorg).
-
 # Links
 
 We currently have:
