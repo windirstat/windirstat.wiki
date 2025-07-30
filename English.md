@@ -1,7 +1,7 @@
 TBD: English help
 
 # Keyboard shortcuts
-## Main Functions
+## Main Controls
 |Keys Combo|Command|Keys Combo|Command|Keys Combo|Command|
 | --- | --- | --- | --- | --- | --- |
 |`Ctrl`+`O`|Select Target|`Ctrl`+`I`|Options|`Ctrl`+`Alt`+`E`|Run Elevated|
