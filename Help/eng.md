@@ -21,5 +21,5 @@ TBD: English help
 ## Treemap Controls
 |Keys Combo|Command|Keys Combo|Command|
 | --- | --- | --- | --- |
-|`Ctrl`+`-`or /|Select Parent|`Ctrl`+`+` or *|Reselect Child|
+|`Ctrl`+`-` or `/`|Select Parent|`Ctrl`+`+` or `*`|Reselect Child|
 |`+`|Zoom In|`-`|Zoom Out|
