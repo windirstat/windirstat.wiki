@@ -1,25 +1,25 @@
 TBD: English help
 
 # Keyboard shortcuts
-## Main Controls
+## Main
 |Keys Combo|Command|Keys Combo|Command|Keys Combo|Command|
 | --- | --- | --- | --- | --- | --- |
 |`Ctrl`+`O`|Select Target|`Ctrl`+`I`|Options|`Ctrl`+`Alt`+`E`|Run Elevated|
 |`Ctrl`+`Alt`+`L`|Load Results from CSV|`Ctrl`+`Alt`+`S`|Save Results to CSV|
-## Cleanup Controls
+|`F5`|Refresh Selected|`Shift`+`F5`|Refresh All|
+## Cleanup
 |Keys Combo|Command|Keys Combo|Command|
 | --- | --- | --- | --- |
 |`Enter`|Open|`Alt`+`Enter`|Properties|
 |`Ctrl`+`C`|Copy Path|`Ctrl`+`E`|Select in Explorer|
 |`Del`|Delete|`Shift`+`Delete`|Delete Permanently|
 |`Ctrl`+`P`|Open in Command Prompt|`Ctrl`+`S`|Open in PowerShell|`Ctrl`+`C`|Copy Path|
-## UI Controls
+## UI
 |Keys Combo|Command|Keys Combo|Command|
 | --- | --- | --- | --- |
-|`F5`|Refresh Selected|`Shift`+`F5`|Refresh All|
 |`F6`|Show Free Space|`F7`|Show Unknown|
 |`F8`|Show File Types|`F9`|Show Treemap|
-## Treemap Controls
+## Treemap
 |Keys Combo|Command|Keys Combo|Command|
 | --- | --- | --- | --- |
 |`Ctrl`+`-` or `/`|Select Parent|`Ctrl`+`+` or `*`|Reselect Child|
