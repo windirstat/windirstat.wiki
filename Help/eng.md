@@ -13,11 +13,12 @@ TBD: English help
 |`F6`|Show Free Space|`F7`|Show Unknown|
 |`F8`|Show File Types|`F9`|Show Treemap|
 ## Cleanup Controls
-|Keys Combo|Command|Keys Combo|Command|Keys Combo|Command|
-| --- | --- | --- | --- | --- | --- |
-|`Enter`|Open|`Ctrl`+`E`|Select in Explorer|`Alt`+`Enter`|Properties|
-|`Ctrl`+`P`|Open in Command Prompt|`Ctrl`+`S`|Open in PowerShell|`Ctrl`+`C`|Copy Path|
+|Keys Combo|Command|Keys Combo|Command|
+| --- | --- | --- | --- |
+|`Enter`|Open|`Ctrl`+`E`|Select in Explorer|
+|`Ctrl`+`C`|Copy Path|`Alt`+`Enter`|Properties|
 |`Del`|Delete|`Shift`+`Delete`|Delete Permanently|
+|`Ctrl`+`P`|Open in Command Prompt|`Ctrl`+`S`|Open in PowerShell|`Ctrl`+`C`|Copy Path|
 ## Treemap Controls
 |Keys Combo|Command|Keys Combo|Command|
 | --- | --- | --- | --- |
