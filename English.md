@@ -9,8 +9,8 @@ TBD: English help
 ## Cleanup Controls
 |Keys Combo|Command|Keys Combo|Command|
 | --- | --- | --- | --- |
-|`Enter`|Open|`Ctrl`+`E`|Select in Explorer|
-|`Ctrl`+`C`|Copy Path|`Alt`+`Enter`|Properties|
+|`Enter`|Open|`Alt`+`Enter`|Properties|
+|`Ctrl`+`C`|Copy Path|`Ctrl`+`E`|Select in Explorer|
 |`Del`|Delete|`Shift`+`Delete`|Delete Permanently|
 |`Ctrl`+`P`|Open in Command Prompt|`Ctrl`+`S`|Open in PowerShell|`Ctrl`+`C`|Copy Path|
 ## UI Controls
