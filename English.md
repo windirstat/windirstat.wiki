@@ -11,8 +11,8 @@ TBD: English help
 |Keys Combo|Command|Keys Combo|Command|
 | --- | --- | --- | --- |
 |`Enter`|Open|`Alt`+`Enter`|Properties|
-|`Ctrl`+`C`|Copy Path|`Ctrl`+`E`|Select in Explorer|
 |`Del`|Delete|`Shift`+`Delete`|Delete Permanently|
+|`Ctrl`+`C`|Copy Path|`Ctrl`+`E`|Select in Explorer|
 |`Ctrl`+`P`|Open in Command Prompt|`Ctrl`+`S`|Open in PowerShell|`Ctrl`+`C`|Copy Path|
 ## User Interface
 |Keys Combo|Command|Keys Combo|Command|
