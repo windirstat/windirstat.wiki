@@ -14,7 +14,7 @@ TBD: English help
 |`Ctrl`+`C`|Copy Path|`Ctrl`+`E`|Select in Explorer|
 |`Del`|Delete|`Shift`+`Delete`|Delete Permanently|
 |`Ctrl`+`P`|Open in Command Prompt|`Ctrl`+`S`|Open in PowerShell|`Ctrl`+`C`|Copy Path|
-## UI
+## User Interface
 |Keys Combo|Command|Keys Combo|Command|
 | --- | --- | --- | --- |
 |`F6`|Show Free Space|`F7`|Show Unknown|
