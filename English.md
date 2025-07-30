@@ -6,12 +6,6 @@ TBD: English help
 | --- | --- | --- | --- | --- | --- |
 |`Ctrl`+`O`|Select Target|`Ctrl`+`I`|Options|`Ctrl`+`Alt`+`E`|Run Elevated|
 |`Ctrl`+`Alt`+`L`|Load Results from CSV|`Ctrl`+`Alt`+`S`|Save Results to CSV|
-## UI Controls
-|Keys Combo|Command|Keys Combo|Command|
-| --- | --- | --- | --- |
-|`F5`|Refresh Selected|`Shift`+`F5`|Refresh All|
-|`F6`|Show Free Space|`F7`|Show Unknown|
-|`F8`|Show File Types|`F9`|Show Treemap|
 ## Cleanup Controls
 |Keys Combo|Command|Keys Combo|Command|
 | --- | --- | --- | --- |
@@ -19,6 +13,12 @@ TBD: English help
 |`Ctrl`+`C`|Copy Path|`Alt`+`Enter`|Properties|
 |`Del`|Delete|`Shift`+`Delete`|Delete Permanently|
 |`Ctrl`+`P`|Open in Command Prompt|`Ctrl`+`S`|Open in PowerShell|`Ctrl`+`C`|Copy Path|
+## UI Controls
+|Keys Combo|Command|Keys Combo|Command|
+| --- | --- | --- | --- |
+|`F5`|Refresh Selected|`Shift`+`F5`|Refresh All|
+|`F6`|Show Free Space|`F7`|Show Unknown|
+|`F8`|Show File Types|`F9`|Show Treemap|
 ## Treemap Controls
 |Keys Combo|Command|Keys Combo|Command|
 | --- | --- | --- | --- |
