@@ -25,5 +25,6 @@ TBD: English help
 ## Treemap
 |Shortcut|Command|Shortcut|Command|
 | --- | --- | --- | --- |
+|`Ctrl`+`L`|Use Logical Size|
 |`Ctrl`+`-` or `/`|Select Parent|`Ctrl`+`+` or `*`|Reselect Child|
 |`+`|Zoom In|`-`|Zoom Out|
