@@ -1,6 +1,6 @@
 TBD: English help
 # File Attributes
-|Attribute|Meanings|
+|Attribute|Definition|
 | --- | --- |
 |R|READONLY|
 |H|HIDDEN|
