@@ -26,5 +26,5 @@ TBD: English help
 |Shortcut|Command|Shortcut|Command|
 | --- | --- | --- | --- |
 |`F9`|Show Treemap|`Ctrl`+`L`|Use Logical Size|
-|`Ctrl`+`-` or `/`|Select Parent|`Ctrl`+`+` or `*`|Reselect Child|
-|`+`|Zoom In|`-`|Zoom Out|
+|`Ctrl`+`-` or `Num /`|Select Parent|`Ctrl`+`+` or `Num *`|Reselect Child|
+|`Num +`|Zoom In|`Num -`|Zoom Out|
