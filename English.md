@@ -21,7 +21,12 @@ TBD: English help
 |`F6`|Show Free Space|`F7`|Show Unknown|
 |`F8`|Show File Types|`F9`|Show Treemap|
 |`F10`|Show Toolbar|`F11`|Show Statusbar|
-
+## Tree View
+|Shortcut|Command|Shortcut|Command|
+| --- | --- | --- | --- |
+|`Up`|Selection Up|`Down`|Selection Down|
+|`Left`|Collapse Tree|`Right`|Expend Tree|
+|`Space`|Toggle Expend/Collapse Tree|
 ## Treemap
 |Shortcut|Command|Shortcut|Command|
 | --- | --- | --- | --- |
