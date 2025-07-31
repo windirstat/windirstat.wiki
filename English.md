@@ -1,4 +1,14 @@
 TBD: English help
+# File Attributes
+|Attribute|Meanings|
+| --- | --- |
+|R|READONLY|
+|H|HIDDEN|
+|S|SYSTEM|
+|A|ARCHIVE|
+|C|COMPRESSED|
+|E|ENCRYPTED|
+|Z|SPARSE FILE|
 
 # Keyboard shortcuts
 ## Basic
