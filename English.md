@@ -1,15 +1,11 @@
 TBD: English help
 # File Attributes
-|Attribute|Definition|
-| --- | --- |
-|R|READONLY|
-|H|HIDDEN|
-|S|SYSTEM|
+|Attribute|Definition|Attribute|Definition|
+| --- | --- | --- | --- |
+|R|READONLY|C|COMPRESSED|
+|H|HIDDEN|E|ENCRYPTED|
+|S|SYSTEM|Z|SPARSE FILE|
 |A|ARCHIVE|
-|C|COMPRESSED|
-|E|ENCRYPTED|
-|Z|SPARSE FILE|
-
 # Keyboard shortcuts
 ## Basic
 |Shortcut|Command|Shortcut|Command|
