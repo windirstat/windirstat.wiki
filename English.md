@@ -34,9 +34,9 @@ TBD: English help
 ## Folder List
 |Shortcut|Command|Shortcut|Command|
 | --- | --- | --- | --- |
-|`Up`|Selection Up|`Down`|Selection Down|
-|`Left`|Collapse Tree|`Right`|Expend Tree|
-|`Space`|Toggle Expend/Collapse Tree|
+|`△`|Selection Up|`▽`|Selection Down|
+|`◁`|Collapse Tree|`▷`|Expand Tree|
+|`Space`|Toggle Expand/Collapse Tree|
 ## Treemap
 |Shortcut|Command|Shortcut|Command|
 | --- | --- | --- | --- |
