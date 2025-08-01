@@ -18,7 +18,7 @@ TBD: English help
 |`Ctrl`+`Alt`+`L`|Load Results from CSV|`Ctrl`+`Alt`+`S`|Save Results to CSV|
 |`Ctrl`+`Alt`+`E`|Run Elevated|`F1`|Help|
 |`F5`|Refresh Selected|`Shift`+`F5`|Refresh All|
-## Cleanup
+## Clean Up
 |Shortcut|Command|Shortcut|Command|
 | --- | --- | --- | --- |
 |`Enter`|Open|`Alt`+`Enter`|Properties|
@@ -31,7 +31,7 @@ TBD: English help
 |`F6`|Show Free Space|`F7`|Show Unknown|
 |`F8`|Show File Types|`F9`|Show Treemap|
 |`F10`|Show Toolbar|`F11`|Show Statusbar|
-## Tree View
+## Folder List
 |Shortcut|Command|Shortcut|Command|
 | --- | --- | --- | --- |
 |`Up`|Selection Up|`Down`|Selection Down|
