@@ -10,17 +10,17 @@ TBD: English help
 ## Basic
 |Shortcut|Command|Shortcut|Command|
 | --- | --- | --- | --- |
-|`Ctrl`+`O`|Select Target|`Ctrl`+`I`|Options|
-|`Ctrl`+`Alt`+`L`|Load Results from CSV|`Ctrl`+`Alt`+`S`|Save Results to CSV|
-|`Ctrl`+`Alt`+`E`|Run Elevated|`F1`|Help|
-|`F5`|Refresh Selected|`Shift`+`F5`|Refresh All|
+|`Ctrl` `O`|Select Target|`Ctrl` `I`|Options|
+|`Ctrl` `Alt` `L`|Load Results from CSV|`Ctrl` `Alt` `S`|Save Results to CSV|
+|`Ctrl` `Alt` `E`|Run Elevated|`F1`|Help|
+|`F5`|Refresh Selected|`Shift` `F5`|Refresh All|
 ## Clean Up
 |Shortcut|Command|Shortcut|Command|
 | --- | --- | --- | --- |
-|`Enter`|Open|`Alt`+`Enter`|Properties|
-|`Del`|Delete|`Shift`+`Delete`|Delete Permanently|
-|`Ctrl`+`C`|Copy Path|`Ctrl`+`E`|Select in Explorer|
-|`Ctrl`+`P`|Open in Command Prompt|`Ctrl`+`S`|Open in PowerShell|`Ctrl`+`C`|Copy Path|
+|`Enter`|Open|`Alt` `Enter`|Properties|
+|`Del`|Delete|`Shift` `Delete`|Delete Permanently|
+|`Ctrl` `C`|Copy Path|`Ctrl` `E`|Select in Explorer|
+|`Ctrl` `P`|Open in Command Prompt|`Ctrl` `S`|Open in PowerShell|`Ctrl` `C`|Copy Path|
 ## User Interface
 |Shortcut|Command|Shortcut|Command|
 | --- | --- | --- | --- |
@@ -36,6 +36,6 @@ TBD: English help
 ## Treemap
 |Shortcut|Command|Shortcut|Command|
 | --- | --- | --- | --- |
-|`F9`|Show Treemap|`Ctrl`+`L`|Use Logical Size|
-|`Ctrl`+`-` or `Num /`|Select Parent|`Ctrl`+`+` or `Num *`|Reselect Child|
+|`F9`|Show Treemap|`Ctrl` `L`|Use Logical Size|
+|`Ctrl` `-` or `Num /`|Select Parent|`Ctrl` `+` or `Num *`|Reselect Child|
 |`Num +`|Zoom In|`Num -`|Zoom Out|
