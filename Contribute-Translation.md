@@ -1,4 +1,6 @@
-﻿* https://www.loc.gov/standards/iso639-2/php/code_list.php
+﻿# Codes for the Representation of Names of Languages
+* https://www.loc.gov/standards/iso639-2/php/code_list.php
+
 # Language to File Mapping
 
 This document provides a comprehensive overview of the language-to-file mapping as defined in the `langs.rc` resource file. These entries are used by the application to locate and load the correct localization file for each language, ensuring all strings and UI elements are correctly translated.
@@ -7,25 +9,25 @@ The localization files are located in the `windirstat\res\langs\` directory of t
 
 **Note:** The application uses these `.txt` files during development, but the `.bin` files of the same name are generated from them as part of the build process for use to compile the binary executables.
 
-| File Name | Language Name |
-| :--- | :--- |
-| `lang_cs.txt` | Czech (Czech Republic) |
-| `lang_de.txt` | German (Germany) |
-| `lang_en.txt` | English (United States) |
-| `lang_es.txt` | Spanish (Spain & Mexico) |
-| `lang_et.txt` | Estonian (Neutral) |
-| `lang_fi.txt` | Finnish (Finland) |
-| `lang_fr.txt` | French (France) |
-| `lang_hk.txt` | Chinese (Traditional, Hong Kong) |
-| `lang_hu.txt` | Hungarian (Hungary) |
-| `lang_it.txt` | Italian (Italy) |
-| `lang_ja.txt` | Japanese (Neutral) |
-| `lang_ko.txt` | Korean (Korea) |
-| `lang_nl.txt` | Dutch (Netherlands) |
-| `lang_no.txt` | Norwegian (Norway) |
-| `lang_pl.txt` | Polish (Poland) |
-| `lang_pt.txt` | Portuguese (Brazil) |
-| `lang_ru.txt` | Russian (Russia) |
-| `lang_sv.txt` | Swedish (Sweden) |
-| `lang_tr.txt` | Turkish (Neutral) |
-| `lang_zh.txt` | Chinese (Simplified) |
+| File Name | Language Name | Code Page |
+| :--- | :--- | :--- |
+| `lang_cs.txt` | Czech (Czech Republic) | 1250 |
+| `lang_de.txt` | German (Germany) | 1252 |
+| `lang_en.txt` | English (Neutral) | 1252 |
+| `lang_es.txt` | Spanish (Neutral) | 1252 |
+| `lang_et.txt` | Estonian (Neutral) | 1257|
+| `lang_fi.txt` | Finnish (Finland) | 1252 |
+| `lang_fr.txt` | French (France) | 1252 |
+| `lang_hk.txt` | Chinese (Traditional, Hong Kong) | 950 |
+| `lang_hu.txt` | Hungarian (Hungary) | 1250 |
+| `lang_it.txt` | Italian (Italy) | 1252 |
+| `lang_ja.txt` | Japanese (Neutral) | 932 |
+| `lang_ko.txt` | Korean (Neutral) | 949 |
+| `lang_nl.txt` | Dutch (Netherlands) | 1252 |
+| `lang_no.txt` | Norwegian (Norway) | 1252 |
+| `lang_pl.txt` | Polish (Poland) | 1250 |
+| `lang_pt.txt` | Portuguese (Brazil) | 1252 |
+| `lang_ru.txt` | Russian (Russia) | 1251 |
+| `lang_sv.txt` | Swedish (Sweden) | 1252 |
+| `lang_tr.txt` | Turkish (Neutral) | 1254 |
+| `lang_zh.txt` | Chinese (Simplified) | 936 |
