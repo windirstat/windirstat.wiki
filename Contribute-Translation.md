@@ -3,7 +3,7 @@
 
 # Language to File Mapping
 
-This document provides a comprehensive overview of the language-to-file mapping as defined in the `windirstat\langs.rc` resource file. These entries are used by the WinDirStat to locate and load the correct embedded localization file for each language, please ensuring all strings and UI elements are correctly translated, missing entries would fallback using the strings in English (Neutral).
+This document provides a comprehensive overview of the language-to-file mapping as defined in the `windirstat\langs.rc` resource file. These entries are used by the WinDirStat to locate and load the correct embedded localization file for each language, please ensuring all strings and UI elements are correctly translated, WinDirStat would fallback using the strings in English (Neutral) if there are missing entries.
 
 The localization files are located in the `windirstat\res\langs\` directory of the repository.
 
