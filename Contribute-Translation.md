@@ -9,25 +9,25 @@ The localization files are located in the `windirstat\res\langs\` directory of t
 
 **Note:** The WinDirStat project uses these `.txt` files during development, but the `.bin` files of the same name are generated from them as part of the build process for use to compile the binary executables.
 
-| File Name | Language Name | Code Page |
-| :--- | :--- | :--- |
-| `lang_cs.txt` | Czech (Czech Republic) | 1250 |
-| `lang_de.txt` | German (Germany) | 1252 |
-| `lang_en.txt` | English (Neutral) | 1252 |
-| `lang_es.txt` | Spanish (Neutral) | 1252 |
-| `lang_et.txt` | Estonian (Neutral) | 1257|
-| `lang_fi.txt` | Finnish (Finland) | 1252 |
-| `lang_fr.txt` | French (France) | 1252 |
-| `lang_hk.txt` | Chinese (Traditional, Hong Kong) | 950 |
-| `lang_hu.txt` | Hungarian (Hungary) | 1250 |
-| `lang_it.txt` | Italian (Italy) | 1252 |
-| `lang_ja.txt` | Japanese (Neutral) | 932 |
-| `lang_ko.txt` | Korean (Neutral) | 949 |
-| `lang_nl.txt` | Dutch (Netherlands) | 1252 |
-| `lang_no.txt` | Norwegian (Norway) | 1252 |
-| `lang_pl.txt` | Polish (Poland) | 1250 |
-| `lang_pt.txt` | Portuguese (Brazil) | 1252 |
-| `lang_ru.txt` | Russian (Russia) | 1251 |
-| `lang_sv.txt` | Swedish (Sweden) | 1252 |
-| `lang_tr.txt` | Turkish (Neutral) | 1254 |
-| `lang_zh.txt` | Chinese (Simplified) | 936 |
+| Language Name | File Name | Code Page |
+|:---|:---|:---|
+| Chinese (Simplified) | `lang_zh.txt` | 936 |
+| Chinese (Traditional, Hong Kong) | `lang_hk.txt` | 950 |
+| Czech (Czech Republic) | `lang_cs.txt` | 1250 |
+| Dutch (Netherlands) | `lang_nl.txt` | 1252 |
+| English (Neutral) | `lang_en.txt` | 1252 |
+| Estonian (Neutral) | `lang_et.txt` | 1257 |
+| Finnish (Finland) | `lang_fi.txt` | 1252 |
+| French (France) | `lang_fr.txt` | 1252 |
+| German (Germany) | `lang_de.txt` | 1252 |
+| Hungarian (Hungary) | `lang_hu.txt` | 1250 |
+| Italian (Italy) | `lang_it.txt` | 1252 |
+| Japanese (Neutral) | `lang_ja.txt` | 932 |
+| Korean (Neutral) | `lang_ko.txt` | 949 |
+| Norwegian (Norway) | `lang_no.txt` | 1252 |
+| Polish (Poland) | `lang_pl.txt` | 1250 |
+| Portuguese (Brazil) | `lang_pt.txt` | 1252 |
+| Russian (Russia) | `lang_ru.txt` | 1251 |
+| Spanish (Neutral) | `lang_es.txt` | 1252 |
+| Swedish (Sweden) | `lang_sv.txt` | 1252 |
+| Turkish (Neutral) | `lang_tr.txt` | 1254 |
