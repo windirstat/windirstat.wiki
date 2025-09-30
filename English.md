@@ -27,6 +27,10 @@ TBD: English help
 |`F6`|Show Free Space|`F7`|Show Unknown|
 |`F8`|Show File Types|`F9`|Show Treemap|
 |`F10`|Show Toolbar|`F11`|Show Statusbar|
+## Tabbed Views
+|Shortcut|Command|Shortcut|Command|Shortcut|Command|Shortcut|Command|
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `Ctrl` `F1` |All Files| `Ctrl` `F2` |Largest Files| `Ctrl` `F3` |Duplicate Files| `Ctrl` `F4` |Search Results|
 ## Folder List
 |Shortcut|Command|Shortcut|Command|
 | --- | --- | --- | --- |
