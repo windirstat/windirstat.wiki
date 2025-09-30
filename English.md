@@ -1,26 +1,18 @@
 TBD: English help
 # File Attributes
-|Attribute|Definition|Attribute|Definition|
-| --- | --- | --- | --- |
-|R|READONLY|C|COMPRESSED|
-|H|HIDDEN|E|ENCRYPTED|
-|S|SYSTEM|Z|SPARSE FILE|
-|A|ARCHIVE|
+|Attribute|Definition|Attribute|Definition|Attribute|Definition|Attribute|Definition|
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|R|READONLY|S|SYSTEM|H|HIDDEN|A|ARCHIVE|
+|C|COMPRESSED|E|ENCRYPTED|Z|SPARSE FILE|
 # Keyboard shortcuts
 ## Basic
 |Shortcut|Command|Shortcut|Command|
 | --- | --- | --- | --- |
 |`Ctrl` `O`|Select Target|`Ctrl` `I`|Options|
 |`Ctrl` `Alt` `L`|Load Results from CSV|`Ctrl` `Alt` `S`|Save Results to CSV|
-|`Ctrl` `Alt` `E`|Run Elevated|`F1`|Help|
+|`Ctrl` `Alt` `E`|Run Elevated|`Ctrl` `F`|Search|
 |`F5`|Refresh Selected|`Shift` `F5`|Refresh All|
-## Clean Up
-|Shortcut|Command|Shortcut|Command|
-| --- | --- | --- | --- |
-|`Enter`|Open|`Alt` `Enter`|Properties|
-|`Del`|Delete|`Shift` `Delete`|Delete Permanently|
-|`Ctrl` `C`|Copy Path|`Ctrl` `E`|Select in Explorer|
-|`Ctrl` `P`|Open in Command Prompt|`Ctrl` `S`|Open in PowerShell|`Ctrl` `C`|Copy Path|
+|`F1`|Help|
 ## User Interface
 |Shortcut|Command|Shortcut|Command|
 | --- | --- | --- | --- |
@@ -30,7 +22,11 @@ TBD: English help
 ## Tabbed Views
 |Shortcut|Command|Shortcut|Command|Shortcut|Command|Shortcut|Command|
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| `Ctrl` `F1` |All Files| `Ctrl` `F2` |Largest Files| `Ctrl` `F3` |Duplicate Files| `Ctrl` `F4` |Search Results|
+|`Ctrl` `F1`|All Files|`Ctrl` `F2`|Largest Files|`Ctrl` `F3`|Duplicate Files|`Ctrl` `F4`|Search Results|
+## Scan Controls
+|Shortcut|Command|Shortcut|Command|Shortcut|Command|
+| --- | --- | --- | --- | --- | --- |
+|`Ctrl` `Alt` `R`|Resume|`Ctrl` `Alt` `Space`|Suspend|`Ctrl` `Alt` `T`|Stop|
 ## Folder List
 |Shortcut|Command|Shortcut|Command|
 | --- | --- | --- | --- |
@@ -43,3 +39,10 @@ TBD: English help
 |`F9`|Show Treemap|`Ctrl` `L`|Use Logical Size|
 |`Ctrl` `-` or `Num /`|Select Parent|`Ctrl` `+` or `Num *`|Reselect Child|
 |`Num +`|Zoom In|`Num -`|Zoom Out|
+## Clean Up
+|Shortcut|Command|Shortcut|Command|
+| --- | --- | --- | --- |
+|`Enter`|Open|`Alt` `Enter`|Properties|
+|`Del`|Delete|`Shift` `Delete`|Delete Permanently|
+|`Ctrl` `C`|Copy Path|`Ctrl` `E`|Select in Explorer|
+|`Ctrl` `P`|Open in Command Prompt|`Ctrl` `S`|Open in PowerShell|`Ctrl` `C`|Copy Path|
