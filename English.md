@@ -6,13 +6,12 @@ TBD: English help
 |C|COMPRESSED|E|ENCRYPTED|Z|SPARSE FILE|
 # Keyboard shortcuts
 ## Basic
-|Shortcut|Command|Shortcut|Command|
-| --- | --- | --- | --- |
-|`Ctrl` `O`|Select Target|`Ctrl` `I`|Options|
-|`Ctrl` `Alt` `L`|Load Results from CSV|`Ctrl` `Alt` `S`|Save Results to CSV|
-|`Ctrl` `Alt` `E`|Run Elevated|`Ctrl` `F`|Search|
-|`F5`|Refresh Selected|`Shift` `F5`|Refresh All|
-|`F1`|Help|
+|Shortcut|Command|Shortcut|Command|Shortcut|Command|
+| --- | --- | --- | --- | --- | --- |
+|`Ctrl` `O`|Select Target|`Ctrl` `I`|Options|`Ctrl` `F`|Search|
+|`Ctrl` `Alt` `L`|Load Results from CSV|`Ctrl` `Alt` `S`|Save Results to CSV|`Ctrl` `Alt` `E`|Run Elevated|
+|`F1`|Help|`F5`|Refresh Selected|`Shift` `F5`|Refresh All|
+
 ## User Interface
 |Shortcut|Command|Shortcut|Command|
 | --- | --- | --- | --- |
