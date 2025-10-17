@@ -24,9 +24,9 @@ The localization files are located in the `windirstat\res\langs\` directory of t
 
 **Note:** The WinDirStat project uses these `.txt` files during development, but the `.bin` files of the same name are generated from them as part of the build process for use to compile the binary executables.
 
-| Language Name | File Name | Code Page | Translator | Contributer |
+| Language Name | File Name | Code Page | Translator | Contributor |
 |:---|:---|:---|:---|:---|
-| Chinese (Simplified) | `lang_zh.txt` | 936 | |
+| Chinese (Simplified) | `lang_zh.txt` | 936 ||
 | Chinese (Traditional, Hong Kong) | `lang_hk.txt` | 950 | @harryytm ||
 | Czech (Czech Republic) | `lang_cs.txt` | 1250 ||@PEERSOFTdev |
 | Dutch (Netherlands) | `lang_nl.txt` | 1252 || @BudsieBuds |
