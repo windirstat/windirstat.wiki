@@ -3,10 +3,18 @@
 
 # Testing your translations
 
-WinDirStat have built-in function to load external localization file for testing without recompile the binary
-1. Name your translated language file to lang_en.txt and place it the same location as WinDirStat exe file
-2. Go to `Options` → `Settings` → `General`, set the Language to `English` and restart
+WinDirStat can load external language files placed in the application folder, allowing you to test your translations without needing to recompile the source code.
 
+This method works with any language code that is **built into WinDirStat**, but for simplicity and ease of testing, you only need to rename your translated file to target the **English** setting.
+
+### Steps to Test Your File
+
+1.  **Preparation:** Rename your completed translation file to `lang_en.txt`.
+2.  **Placement:** Place the `lang_en.txt` file into the same directory as the `WinDirStat.exe` file (the application's main folder).
+3.  **Configure:** Launch WinDirStat, go to **Options** → **Settings** → **General**, and ensure the **Language** dropdown is set to **English**.
+4.  **Verification:** **Restart WinDirStat.** The application will now check the folder, find the external `lang_en.txt` file, load your translated text, and use it instead of the internal English resource.
+
+> **Note:** Although any language code supported by the built-in languages (e.g., `lang_de.txt`, `lang_fr.txt`) would technically work if the corresponding language is selected in the settings, using `lang_en.txt` ensures the simplest and most consistent testing process across all installations.
 
 # Localization File Name to Language Mapping
 
