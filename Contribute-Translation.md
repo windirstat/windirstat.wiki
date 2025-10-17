@@ -1,6 +1,13 @@
 ﻿# Codes for the Representation of Names of Languages
 * https://www.loc.gov/standards/iso639-2/php/code_list.php
 
+# Testing your translations
+
+WinDirStat have built-in function to load external localization file for testing without recompile the binary
+1. Name your translated language file to lang_en.txt and place it the same location as WinDirStat exe file
+2. Go to `Options` → `Settings` → `General`, set the Language to `English` and restart
+
+
 # Localization File Name to Language Mapping
 
 This document provides a comprehensive overview of the file-to-language mapping of the existing localization files as defined in the `windirstat\langs.rc` resource file. These localization files are used by WinDirStat to locate and load the correct embedded localization file data for each language, please ensure all strings and UI elements are correctly translated, WinDirStat would fallback using the string entries  in English (Neutral) if there is missing entries in the localization file.
