@@ -35,7 +35,7 @@ The localization files are located in the `windirstat\res\langs\` directory of t
 | Finnish (Finland) | `lang_fi.txt` | 1252 |||
 | French (France) | `lang_fr.txt` | 1252 || @ebourg |
 | German (Germany) | `lang_de.txt` | 1252 || @rk-pse |
-| Hungarian (Hungary) | `lang_hu.txt` | 1250 |||
+| Hungarian (Hungary) | `lang_hu.txt` | 1250 || @efi99 |
 | Italian (Italy) | `lang_it.txt` | 1252 || @vittoso |
 | Japanese (Neutral) | `lang_ja.txt` | 932 | @ShortArrow |
 | Korean (Neutral) | `lang_ko.txt` | 949 | @VenusGirl ||
