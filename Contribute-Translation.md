@@ -47,5 +47,3 @@ The localization files are located in the `windirstat\res\langs\` directory of t
 | Spanish (Neutral)                | `lang_es.txt`    | 1252      |             | @Avaruz                        |
 | Swedish (Sweden)                 | `lang_sv.txt`    | 1252      | @Sopor      |                                |
 | Turkish (Neutral)                | `lang_tr.txt`    | 1254      | @ileri      |                                |
-
-[!TIPS]
