@@ -23,27 +23,31 @@ This document provides a comprehensive overview of the file-to-language mapping 
 
 The localization files are located in the `windirstat\res\langs\` directory of the repository.
 
-**Note:** The WinDirStat project uses these `.txt` files during development, but the `.bin` files of the same name are generated from them as part of the build process for use to compile the binary executables.
+> [!NOTE]
+> The WinDirStat project uses these `.txt` files during development, but the `.bin` files of the same name are generated from them as part of the build process for use to compile the binary executables.
 
-| Language Name                    | File Name        | Code Page | Translator  | Contributor                    |
-|:---------------------------------|:-----------------|:----------|:------------|:-------------------------------|
-| Chinese (Simplified)             | `lang_zh.txt`    | 936       |             |                                |
-| Chinese (Traditional, Hong Kong) | `lang_zh-HK.txt` | 950       | @harryytm   |                                |
-| Czech (Czech Republic)           | `lang_cs.txt`    | 1250      |             | @PEERSOFTdev                   |
-| Dutch (Netherlands)              | `lang_nl.txt`    | 1252      |             | @BudsieBuds                    |
-| English (Neutral)                | `lang_en.txt`    | 1252      |             |                                |
-| Estonian (Neutral)               | `lang_et.txt`    | 1257      |             |                                |
-| Finnish (Finland)                | `lang_fi.txt`    | 1252      |             |                                |
-| French (France)                  | `lang_fr.txt`    | 1252      |             | @ebourg                        |
-| German (Germany)                 | `lang_de.txt`    | 1252      |             | @rk-pse                        |
-| Hungarian (Hungary)              | `lang_hu.txt`    | 1250      |             | @efi99                         |
-| Italian (Italy)                  | `lang_it.txt`    | 1252      |             | @vittoso                       |
-| Japanese (Neutral)               | `lang_ja.txt`    | 932       | @ShortArrow |                                |
-| Korean (Neutral)                 | `lang_ko.txt`    | 949       | @VenusGirl  |                                |
-| Norwegian (Norway)               | `lang_no.txt`    | 1252      |             | @TilKenneth                    |
-| Polish (Poland)                  | `lang_pl.txt`    | 1250      |             |                                |
-| Portuguese (Brazil)              | `lang_pt.txt`    | 1252      |             | @EricPossato @PedroBittarBarao |
-| Russian (Russia)                 | `lang_ru.txt`    | 1251      |             | @dtruebin                      |
-| Spanish (Neutral)                | `lang_es.txt`    | 1252      |             | @Avaruz                        |
-| Swedish (Sweden)                 | `lang_sv.txt`    | 1252      | @Sopor      |                                |
-| Turkish (Neutral)                | `lang_tr.txt`    | 1254      | @ileri      |                                |
+| Language Name                    | File Name        | Translator        | Contributor                    |
+|:---------------------------------|:-----------------|:------------------|:-------------------------------|
+| Chinese (Simplified, China)      | `lang_zh.txt`    |                   |                                |
+| Chinese (Traditional, Hong Kong) | `lang_zh-HK.txt` | @harryytm         |                                |
+| Czech (Czech Republic)           | `lang_cs.txt`    |                   | @PEERSOFTdev                   |
+| Danish (Neutral)                 | `lang_da.txt`    |                   |                                |
+| Dutch (Netherlands)              | `lang_nl.txt`    |                   | @BudsieBuds                    |
+| English (Neutral)                | `lang_en.txt`    |                   |                                |
+| Estonian (Neutral)               | `lang_et.txt`    |                   |                                |
+| Finnish (Finland)                | `lang_fi.txt`    |                   |                                |
+| French (France)                  | `lang_fr.txt`    |                   | @ebourg                        |
+| German (Germany)                 | `lang_de.txt`    |                   | @rk-pse                        |
+| Hungarian (Hungary)              | `lang_hu.txt`    |                   | @efi99                         |
+| Italian (Italy)                  | `lang_it.txt`    |                   | @vittoso                       |
+| Ukrainian (Neutral)              | `lang_uk.txt`    | @korshunov-olexiy |                                |
+| Japanese (Neutral)               | `lang_ja.txt`    | @ShortArrow       |                                |
+| Korean (Neutral)                 | `lang_ko.txt`    | @VenusGirl        |                                |
+| Norwegian (Norway)               | `lang_no.txt`    |                   | @TilKenneth                    |
+| Polish (Poland)                  | `lang_pl.txt`    |                   |                                |
+| Portuguese (Brazil)              | `lang_pt.txt`    |                   | @EricPossato @PedroBittarBarao |
+| Russian (Russia)                 | `lang_ru.txt`    |                   | @dtruebin                      |
+| Slovenian                        | `lang_sl.txt`    | @anderlli0053     |                                |
+| Spanish (Neutral)                | `lang_es.txt`    |                   | @Avaruz                        |
+| Swedish (Sweden)                 | `lang_sv.txt`    | @Sopor            |                                |
+| Turkish (Neutral)                | `lang_tr.txt`    | @ileri            |                                |
