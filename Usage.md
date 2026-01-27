@@ -1,4 +1,10 @@
-TBD: English help
+# Command Line Options
+- `windirstat.exe C:\PathToScan`
+- `windirstat.exe C:\ D:\`
+- `windirstat.exe /SaveToCSV C:\CSVPath.csv C:\PathToScan`
+- `windirstat.exe /LoadFromCSV C:\CSVPath.csv C:\PathToScan`
+- `windirstat.exe /SaveDupesToCSV C:\CSVPath.csv C:\PathToScan`
+
 # File Attributes
 |Attribute|Definition|Attribute|Definition|Attribute|Definition|Attribute|Definition|
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
