@@ -13,8 +13,6 @@ In brief the process is as follows:
     * Include some basic information from the summary page of `msinfo32.exe`.
     * If you are logged in, you will receive notifications whenever someone works on the ticket. It will also allow two-way communication, in case more information is required - even though you have read Simon's article and followed his advice, of course ;)
 
-You believe WinDirStat caused a blue-screen (system crash) on your computer? [This might help](Issues/BSOD) shed light on the issue. And by the way, it didn't. Promised!
-
 ## "Bugs"
 
 I know people still tend to use the term *bug*, and I won't hold it against you if you do, but I prefer to use the term *defect* instead of *bug*.
