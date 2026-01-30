@@ -18,7 +18,7 @@ Pick from the topics below for more information:
 * [[Contribute Code]] changes to WinDirStat, make sure you keep in mind the requirements before contributing
 * [[Building]] WinDirStat from source code
 
-# WinDirStat alternatives for other operating systems
+# WinDirStat Alternatives
 
 * [QDirStat](https://github.com/shundhammer/qdirstat) (successor of KDirStat)
     * [KDirStat](https://kdirstat.sourceforge.net/) (Linux and virtually any \*nix that runs KDE/X11)
@@ -27,7 +27,5 @@ Pick from the topics below for more information:
 
 # Links
 
-We currently have:
-
-* a [website](https://windirstat.net/)
-* a [blog](https://blog.windirstat.net/)
+* [Website](https://windirstat.net/)
+* [Blog](https://blog.windirstat.net/)
