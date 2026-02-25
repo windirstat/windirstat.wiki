@@ -22,9 +22,9 @@ This method works with any language code that is **built into WinDirStat**, but 
 The localization files are located in the `windirstat\res\langs\` directory of the repository.
 
 > [!NOTE]
-> The WinDirStat project uses these `.txt` files during development, but the `.bin` files of the same name are generated from them as part of the build process for use to compile the binary executables.
+> The WinDirStat project uses these `.txt` files during development, the `lang_combined.txt` file would be generated during the build process and would be deleted after the compile is complete.
 
-| Language Name                    | File Name        | Translator        | Contributor                    |
+| Language Name                    | File Name        | Translator        | Contributors                   |
 |:---------------------------------|:-----------------|:------------------|:-------------------------------|
 | Chinese (Simplified, China)      | `lang_zh.txt`    |                   |                                |
 | Chinese (Traditional, Hong Kong) | `lang_zh-HK.txt` | @harryytm         |                                |
@@ -41,7 +41,7 @@ The localization files are located in the `windirstat\res\langs\` directory of t
 | Ukrainian (Neutral)              | `lang_uk.txt`    | @korshunov-olexiy |                                |
 | Japanese (Neutral)               | `lang_ja.txt`    | @ShortArrow       |                                |
 | Korean (Neutral)                 | `lang_ko.txt`    | @VenusGirl        |                                |
-| Norwegian (Norway)               | `lang_no.txt`    |                   | @TilKenneth                    |
+| Norwegian (Norway)               | `lang_nb.txt`    |                   | @TilKenneth                    |
 | Polish (Poland)                  | `lang_pl.txt`    |                   |                                |
 | Portuguese (Brazil)              | `lang_pt.txt`    |                   | @EricPossato @PedroBittarBarao |
 | Russian (Russia)                 | `lang_ru.txt`    |                   | @dtruebin                      |
