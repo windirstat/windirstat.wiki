@@ -15,14 +15,14 @@ This method works with any language code that is **built into WinDirStat**, but 
 4.  **Verification:** **Restart WinDirStat.** The application will now check the folder, find the external `lang_en.txt` file, load your translated text, and use it instead of the internal English resource.
 
 > [!NOTE]
-> Although any language code supported by the built-in languages (e.g., `lang_de.txt`, `lang_fr.txt`) would technically work if the corresponding language is selected in the settings, using `lang_en.txt` ensures the simplest and most consistent testing process across all installations.
+> Although any language code supported by the built-in languages (e.g., `lang_de.txt`, `lang_fr.txt`) would technically work if the corresponding language is selected in the settings, using `lang_en.txt` can ensures the simplest and most consistent testing process across all installations.
 
 # Localization File Name to Language Mapping
 
 The localization files are located in the `windirstat\res\langs\` directory of the repository.
 
 > [!NOTE]
-> The WinDirStat project uses these `.txt` files during development, the `lang_combined.txt` file would be generated during the build process and would be deleted after the compile is complete.
+> The WinDirStat project uses these `.txt` files during development, the `lang_combined.bin` file that is needed during compile would be generated during the build process, and the temporary file `lang_combined` would be deleted after the build process is complete.
 
 | Language Name                    | File Name        | Translator        | Contributors                   |
 |:---------------------------------|:-----------------|:------------------|:-------------------------------|
