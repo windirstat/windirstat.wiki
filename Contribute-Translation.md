@@ -26,26 +26,26 @@ The localization files are located in the `windirstat\res\langs\` directory of t
 
 | Language Name                    | File Name        | Translator        | Contributors                   |
 |:---------------------------------|:-----------------|:------------------|:-------------------------------|
-| Chinese (Simplified, China)      | `lang_zh.txt`    |                   |                                |
-| Chinese (Traditional, Hong Kong) | `lang_zh-HK.txt` | @harryytm         |                                |
 | Czech (Czech Republic)           | `lang_cs.txt`    |                   | @PEERSOFTdev                   |
 | Danish (Neutral)                 | `lang_da.txt`    |                   |                                |
-| Dutch (Netherlands)              | `lang_nl.txt`    |                   | @BudsieBuds                    |
+| German (Germany)                 | `lang_de.txt`    |                   | @rk-pse                        |
 | English (Neutral)                | `lang_en.txt`    |                   |                                |
+| Spanish (Neutral)                | `lang_es.txt`    |                   | @Avaruz                        |
 | Estonian (Neutral)               | `lang_et.txt`    |                   |                                |
 | Finnish (Finland)                | `lang_fi.txt`    |                   |                                |
 | French (France)                  | `lang_fr.txt`    |                   | @ebourg                        |
-| German (Germany)                 | `lang_de.txt`    |                   | @rk-pse                        |
 | Hungarian (Hungary)              | `lang_hu.txt`    |                   | @efi99                         |
 | Italian (Italy)                  | `lang_it.txt`    |                   | @vittoso                       |
-| Ukrainian (Neutral)              | `lang_uk.txt`    | @korshunov-olexiy |                                |
+| Norwegian (Norway)               | `lang_nb.txt`    |                   | @TilKenneth                    |
+| Dutch (Netherlands)              | `lang_nl.txt`    |                   | @BudsieBuds                    |
 | Japanese (Neutral)               | `lang_ja.txt`    | @ShortArrow       |                                |
 | Korean (Neutral)                 | `lang_ko.txt`    | @VenusGirl        |                                |
-| Norwegian (Norway)               | `lang_nb.txt`    |                   | @TilKenneth                    |
 | Polish (Poland)                  | `lang_pl.txt`    |                   |                                |
 | Portuguese (Brazil)              | `lang_pt.txt`    |                   | @EricPossato @PedroBittarBarao |
 | Russian (Russia)                 | `lang_ru.txt`    |                   | @dtruebin                      |
 | Slovenian                        | `lang_sl.txt`    | @anderlli0053     |                                |
-| Spanish (Neutral)                | `lang_es.txt`    |                   | @Avaruz                        |
 | Swedish (Sweden)                 | `lang_sv.txt`    | @Sopor            |                                |
 | Turkish (Neutral)                | `lang_tr.txt`    | @ileri            |                                |
+| Ukrainian (Neutral)              | `lang_uk.txt`    | @korshunov-olexiy |                                |
+| Chinese (Simplified, China)      | `lang_zh.txt`    |                   |                                |
+| Chinese (Traditional, Hong Kong) | `lang_zh-HK.txt` | @harryytm         |                                |
