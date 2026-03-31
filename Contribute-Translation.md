@@ -28,7 +28,7 @@ The localization files are located in the `windirstat\res\langs\` directory of t
 |:---------------------------------|:-----------------|:------------------|:-------------------------------|
 | Czech (Czech Republic)           | `lang_cs.txt`    |                   | @PEERSOFTdev                   |
 | Danish (Neutral)                 | `lang_da.txt`    |                   |                                |
-| German (Germany)                 | `lang_de.txt`    |                   | @rk-pse                        |
+| German (Germany)                 | `lang_de.txt`    |                   | @rk-pse @Minding000            |
 | English (Neutral)                | `lang_en.txt`    |                   |                                |
 | Spanish (Neutral)                | `lang_es.txt`    |                   | @Avaruz                        |
 | Estonian (Neutral)               | `lang_et.txt`    |                   |                                |
