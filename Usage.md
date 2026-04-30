@@ -68,5 +68,5 @@
 | Section      | Name                    | Default  | Min     | Max     | Descriptions                                   |
 | :----------- | :---------------------- | :------- | :------ | :------ | :--------------------------------------------- |
 | SearchView   | SearchMaxResults        | 10000    | 1       | 1000000 | Limit maximum number of Search Result          |
-| FileTreeView | SubtreePercentageIndent | 16       | 0       | 1000    | Control the indent width of Subtree Percentage |
+| FileTreeView | SubtreePercentageIndent | 16       | 0       | 1000    | Control the indent of Subtree Percentage |
 
