@@ -65,7 +65,8 @@
 | `Ctrl` `P` | Open in Command Prompt | `Ctrl` `S`       | Open in PowerShell     |
 
 # Hidden Settings
-| Section    | Name             | Default  | Min     | Max     | Descriptions                          |
-| :--------- | :--------------- | :------- | :------ | :------ | :------------------------------------ |
-| SearchView | SearchMaxResults | 10000    | 1       | 1000000 | Limit maximum number of Search Result |
+| Section      | Name                    | Default  | Min     | Max     | Descriptions                                   |
+| :----------- | :---------------------- | :------- | :------ | :------ | :--------------------------------------------- |
+| SearchView   | SearchMaxResults        | 10000    | 1       | 1000000 | Limit maximum number of Search Result          |
+| FileTreeView | SubtreePercentageIndent | 16       | 0       | 1000    | Control the indent width of Subtree Percentage |
 
