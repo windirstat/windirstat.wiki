@@ -5,6 +5,9 @@
 - `windirstat.exe /LoadFromCSV C:\CSVPath.csv C:\PathToScan`
 - `windirstat.exe /SaveDupesToCSV C:\CSVPath.csv C:\PathToScan`
 
+# Filtering
+See [[Filtering]] for guidance on include/exclude folder filters, file-name filters, regex mode, and how filters affect command-line CSV scans.
+
 # File Attributes
 | Attribute | Definition  | Attribute | Definition  | Attribute | Definition  | Attribute | Definition  |
 | :-------: | :---------- | :-------: | :---------- | :-------: | :---------- | :-------: | :---------- |
