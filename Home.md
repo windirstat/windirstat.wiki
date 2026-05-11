@@ -1,32 +1,48 @@
-﻿Welcome to the [WinDirStat](https://windirstat.net) project Wiki.
-# Contact
+# WinDirStat Wiki
 
-* You may write us on the following page in either English, German or Russian: [contact](https://windirstat.net/contact.html)
+WinDirStat is a disk usage analyzer and cleanup assistant for Microsoft Windows. It scans drives or folders, shows where space is used, and gives you tools to inspect, export, and clean up files safely.
 
-# Contribute to this Wiki
+Start with the pages below. They are ordered for end users first, then reference material, then developer and contributor information.
 
-**Note** the contents of the Wiki are subject to the [GNU FDL 1.3](https://www.gnu.org/licenses/fdl-1.3.html).
+## User Guide
 
-This is a work in progress and contributions to the Wiki documentation are most welcome.
+| Page | Use it for |
+| --- | --- |
+| [[Getting Started|Getting-Started]] | Install WinDirStat, run your first scan, and understand the main window. |
+| [[Scanning|Scanning]] | Choose scan targets, use accelerated scanning, enable duplicate detection, and refresh results. |
+| [[Reading Results|Reading-Results]] | Understand the file tree, treemap, extension list, largest files, duplicate files, search results, and file watcher. |
+| [[Search, Filters, and Duplicates|Search-Filters-and-Duplicates]] | Find files, filter scans, compute hashes, and use duplicate detection. |
+| [[Cleaning Up|Cleaning-Up]] | Delete, move, compress, deduplicate, remove Mark-of-the-Web tags, and use Windows cleanup tools. |
 
-# Contribute to WinDirStat
+## Reference
 
-Pick from the topics below for more information:
+| Page | Use it for |
+| --- | --- |
+| [[Advanced Topics|Advanced-Topics]] | Plain-language explanations of physical size, hardlinks, hibernation files, shadow copies, MFT scanning, sparse files, compression, and related topics. |
+| [[Settings|Settings]] | A page-by-page reference for WinDirStat settings. |
+| [[Command Line and CSV|Command-Line-and-CSV]] | Run scans from a command line, save CSV reports, load saved results, and export duplicate reports. |
+| [[Keyboard Shortcuts|Keyboard-Shortcuts]] | Common menu and navigation shortcuts. |
+| [[Troubleshooting|Troubleshooting]] | Fix common problems with access, unknown space, slow scans, cloud files, duplicate detection, and cleanup actions. |
 
-* Report an [[Issue]] you encountered.
-* [[Contribute Translation]]
-* [[Contribute Code]] changes to WinDirStat, make sure you keep in mind the requirements before contributing
-* [[Building]] WinDirStat from source code
-* [[Usage]] and [[Filtering]]
+## Developers and Contributors
 
-# WinDirStat Alternatives
+| Page | Use it for |
+| --- | --- |
+| [[Developers|Developers]] | Build, test, and contribute code. |
+| [[Translations|Contribute-Translation]] | Update or test language files. |
+| [[Report Bugs and Feedback|Report-Bugs]] | File useful issue reports and feature requests. |
 
-* [QDirStat](https://github.com/shundhammer/qdirstat) (successor of KDirStat)
-    * [KDirStat](https://kdirstat.sourceforge.net/) (Linux and virtually any \*nix that runs KDE/X11)
-* [Disk Inventory X](http://www.derlien.com/) (OS X)
-* [GrandPerspective](https://grandperspectiv.sourceforge.net/) (OS X)
+## Safety
 
-# Links
+A scan only reads file system information. Cleanup commands can delete files, change compression, remove alternate data streams, delete shadow copies, or change Windows features. Prefer reviewing selected items in Explorer before deleting them, and use **Delete (to Recycle Bin)** unless you are certain.
 
-* [Website](https://windirstat.net/)
-* [Blog](https://blog.windirstat.net/)
+## Downloads
+
+WinDirStat's popularity has led to unofficial download sites. Install only through the package managers listed in [[Getting Started|Getting-Started]], the official [GitHub releases](https://github.com/windirstat/windirstat/releases), or links from [windirstat.net](https://windirstat.net/).
+
+## Official Links
+
+- [Website](https://windirstat.net/)
+- [Blog](https://blog.windirstat.net/)
+- [GitHub repository](https://github.com/windirstat/windirstat)
+- [GitHub releases](https://github.com/windirstat/windirstat/releases)

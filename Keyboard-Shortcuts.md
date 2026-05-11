@@ -1,0 +1,80 @@
+# Keyboard Shortcuts
+
+These shortcuts mirror WinDirStat menu commands.
+
+## File and View
+
+| Shortcut | Command |
+| --- | --- |
+| `Ctrl+O` | Select Target |
+| `Ctrl+I` | Settings |
+| `Alt+F4` | Exit |
+| `F1` | Help |
+| `F5` | Refresh Selected |
+| `Shift+F5` | Refresh All |
+| `Ctrl+Alt+E` | Run Elevated |
+| `Ctrl+Alt+S` | Save Results To CSV |
+| `Ctrl+Alt+L` | Load Results From CSV |
+
+## Scan Controls
+
+| Shortcut | Command |
+| --- | --- |
+| `Ctrl+Alt+R` | Resume |
+| `Ctrl+Alt+Space` | Suspend |
+| `Ctrl+Alt+T` | Stop |
+
+## Tabs and Views
+
+| Shortcut | Command |
+| --- | --- |
+| `Ctrl+F1` | All Files |
+| `Ctrl+F2` | Largest Files |
+| `Ctrl+F3` | Duplicate Files |
+| `Ctrl+F4` | Search Results |
+| `F6` | Show Free Space |
+| `F7` | Show Unknown |
+| `F8` | Show File Types |
+| `F9` | Show Treemap |
+| `F10` | Show Toolbar |
+| `F11` | Show Status Bar |
+
+## Search and Hashes
+
+| Shortcut | Command |
+| --- | --- |
+| `Ctrl+F` | Search |
+| `Ctrl+H` | Compute Hash |
+
+## Cleanup Actions
+
+| Shortcut | Command |
+| --- | --- |
+| `Enter` | Open selected item |
+| `Alt+Enter` | Properties |
+| `Delete` | Delete to Recycle Bin |
+| `Shift+Delete` | Delete permanently |
+| `Ctrl+C` or `Ctrl+Insert` | Copy Path |
+| `Ctrl+E` | Select in Explorer |
+| `Ctrl+P` | Open Command Prompt |
+| `Ctrl+S` | Open PowerShell |
+| `Ctrl+M` | Move to |
+
+## Treemap
+
+| Shortcut | Command |
+| --- | --- |
+| `Ctrl+L` | Use Logical Size |
+| `+` or `Num +` | Zoom In |
+| `-` or `Num -` | Zoom Out |
+| `.` or `Num .` | Zoom Reset |
+| `/` or `Ctrl+-` | Select Parent |
+| `*` or `Ctrl++` | Reselect Child |
+
+## Custom Cleanups
+
+| Shortcut | Command |
+| --- | --- |
+| `Ctrl+0` through `Ctrl+9` | Run configured custom cleanup entry |
+
+Custom cleanup shortcuts are available only for enabled entries that apply to the current selection.
