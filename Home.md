@@ -6,31 +6,15 @@ Start with the pages below. They are ordered for end users first, then reference
 
 ## User Guide
 
-| Page | Use it for |
-| --- | --- |
-| [[Getting Started|Getting-Started]] | Install WinDirStat, run your first scan, and understand the main window. |
-| [[Scanning|Scanning]] | Choose scan targets, use accelerated scanning, enable duplicate detection, and refresh results. |
-| [[Reading Results|Reading-Results]] | Understand the file tree, treemap, extension list, largest files, duplicate files, search results, and file watcher. |
-| [[Search, Filters, and Duplicates|Search-Filters-and-Duplicates]] | Find files, filter scans, compute hashes, and use duplicate detection. |
-| [[Cleaning Up|Cleaning-Up]] | Delete, move, compress, deduplicate, remove Mark-of-the-Web tags, and use Windows cleanup tools. |
+The User Guide covers everything you need to use WinDirStat day-to-day: installing and running your first scan, choosing what to scan, interpreting the results in the file tree and treemap, finding and filtering files, detecting duplicates, and safely cleaning up space.
 
 ## Reference
 
-| Page | Use it for |
-| --- | --- |
-| [[Advanced Topics|Advanced-Topics]] | Plain-language explanations of physical size, hardlinks, hibernation files, shadow copies, MFT scanning, sparse files, compression, and related topics. |
-| [[Settings|Settings]] | A page-by-page reference for WinDirStat settings. |
-| [[Command Line and CSV|Command-Line-and-CSV]] | Run scans from a command line, save CSV reports, load saved results, and export duplicate reports. |
-| [[Keyboard Shortcuts|Keyboard-Shortcuts]] | Common menu and navigation shortcuts. |
-| [[Troubleshooting|Troubleshooting]] | Fix common problems with access, unknown space, slow scans, cloud files, duplicate detection, and cleanup actions. |
+The Reference section covers topics you may not need every day but are useful to have on hand: plain-language explanations of file system concepts (hardlinks, shadow copies, sparse files, etc.), a complete settings reference, command-line usage and CSV export, keyboard shortcuts, and troubleshooting guides for common problems.
 
 ## Developers and Contributors
 
-| Page | Use it for |
-| --- | --- |
-| [[Developers|Developers]] | Build, test, and contribute code. |
-| [[Translations|Contribute-Translation]] | Update or test language files. |
-| [[Report Bugs and Feedback|Report-Bugs]] | File useful issue reports and feature requests. |
+The Developers and Contributors section is for people who want to help improve WinDirStat — whether by building and contributing code, adding or updating a translation, or filing useful bug reports and feature requests.
 
 ## Safety
 
