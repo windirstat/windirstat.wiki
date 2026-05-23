@@ -22,7 +22,7 @@ A scan only reads file system information. Cleanup commands can delete files, ch
 
 ## Downloads
 
-WinDirStat's popularity has led to unofficial download sites. Install only through the package managers listed in [[Getting Started|Getting-Started]], the official [GitHub releases](https://github.com/windirstat/windirstat/releases), or links from [windirstat.net](https://windirstat.net/).
+WinDirStat's popularity has led to unofficial download sites. Install only through the Microsoft Store and package managers listed in [[Getting Started|Getting-Started]], the official [GitHub releases](https://github.com/windirstat/windirstat/releases), or links from [windirstat.net](https://windirstat.net/).
 
 ## Official Links
 

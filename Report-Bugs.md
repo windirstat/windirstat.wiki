@@ -19,7 +19,7 @@ For defects or crashes, include:
 | WinDirStat version | From **Help > About**. |
 | Windows version | Windows 10, Windows 11, Windows Server version, build if known. |
 | CPU architecture | x64, ARM64, or x86. |
-| Install source | MSI, portable archive, winget, Chocolatey, Scoop, MSIX, or a local build. |
+| Install source | Microsoft Store, MSI, portable archive, winget, Chocolatey, Scoop, MSIX, or a local build. |
 | Scan target | Local NTFS drive, folder, network path, removable drive, VHDX, etc. |
 | Scan options | Elevated, accelerated scanning, duplicate scanning, filters, reparse-point settings. |
 | Exact steps | Numbered steps from launch to failure. |

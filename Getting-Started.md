@@ -6,6 +6,7 @@ This page covers the normal first-use flow: install WinDirStat, choose a target,
 
 Use an official source whenever possible:
 
+- [Microsoft Store](https://apps.microsoft.com/detail/9ph1gl95p3wf)
 - `winget install -e --id WinDirStat.WinDirStat`
 - `choco install windirstat`
 - `scoop install extras/windirstat`
@@ -25,7 +26,7 @@ choco upgrade windirstat
 scoop update windirstat
 ```
 
-If you installed manually, download the current installer or portable archive from the official GitHub releases page.
+If you installed from the Microsoft Store, update WinDirStat through the Store. If you installed manually, download the current installer or portable archive from the official GitHub releases page.
 
 ## First Scan
 
