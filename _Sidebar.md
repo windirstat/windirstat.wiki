@@ -11,7 +11,7 @@
 
 - [[Advanced Topics|Advanced-Topics]]
 - [[Settings|Settings]]
-- [[Command Line and CSV|Command-Line-and-CSV]]
+- [[Command Line and Export|Command-Line-and-CSV]]
 - [[Keyboard Shortcuts|Keyboard-Shortcuts]]
 - [[Troubleshooting|Troubleshooting]]
 
