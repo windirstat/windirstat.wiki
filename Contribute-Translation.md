@@ -68,7 +68,7 @@ When adding a language, use a Windows-recognized locale name in the file name. E
 | Swedish (Sweden)                 | lang_sv.txt    | @Sopor            |                                |
 | Turkish (Neutral)                | lang_tr.txt    | @ileri            |                                |
 | Ukrainian (Neutral)              | lang_uk.txt    | @korshunov-olexiy |                                |
-| Chinese (Simplified, China)      | lang_zh.txt    |                   |                                |
+| Chinese (Simplified, China)      | lang_zh.txt    |                   | @wcxu21                        |
 | Chinese (Traditional, Hong Kong) | lang_zh-HK.txt | @harryytm         |                                |
 
 External files are discovered at startup. Built-in files are combined into `lang_combined.bin` during the build.
