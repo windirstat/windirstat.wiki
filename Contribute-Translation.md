@@ -56,7 +56,7 @@ When adding a language, use a Windows-recognized locale name in the file name. E
 | Finnish (Finland)                | lang_fi.txt    |                   |                                |
 | French (France)                  | lang_fr.txt    |                   | @ebourg                        |
 | Hungarian (Hungary)              | lang_hu.txt    |                   | @efi99                         |
-| Italian (Italy)                  | lang_it.txt    |                   | @vittoso                       |
+| Italian (Italy)                  | lang_it.txt    |                   | @vittoso @bovirus              |
 | Japanese (Neutral)               | lang_ja.txt    | @ShortArrow       |                                |
 | Korean (Neutral)                 | lang_ko.txt    | @VenusGirl        |                                |
 | Norwegian (Norway)               | lang_nb.txt    |                   | @TilKenneth                    |
