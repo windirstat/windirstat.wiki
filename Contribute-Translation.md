@@ -90,3 +90,4 @@ Include:
 - A note about which language and locale were changed.
 - Screenshots only when layout or fit is uncertain.
 - Any translator credit you want listed in the change discussion.
+- Make sure to run `Build Solution` once to trigger build script add new IDS to LangStrings.h and sort the newlines in the language files.
