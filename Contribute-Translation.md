@@ -43,7 +43,7 @@ For quick testing on any system, you can temporarily name the file `lang_en.txt`
 
 ## Add or Update a Language
 
-When adding a language, use a Windows-recognized locale name in the file name. Examples include:
+When adding a language, use a Windows-recognized locale name ([BCP 47](https://en.wikipedia.org/wiki/IETF_language_tag)) in the file name. Examples include:
 
 | Language Name                    | File Name      | Translator        | Contributors                   |
 |:---------------------------------|:---------------|:------------------|:-------------------------------|
@@ -76,7 +76,7 @@ External files are discovered at startup. Built-in files are combined into `lang
 
 ## Quality Checklist
 
-- File encoding is in UTF-8(no BOM)
+- File encoding is in UTF-8 without BOM
 - Have a newline at the end of the file
 - Menus still have usable accelerators.
 - Dialog text fits inside controls.
