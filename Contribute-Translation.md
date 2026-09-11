@@ -47,6 +47,7 @@ When adding a language, use a Windows-recognized locale name in the file name. E
 
 | Language Name                    | File Name      | Translator        | Contributors                   |
 |:---------------------------------|:---------------|:------------------|:-------------------------------|
+| Arabic (Neutral)                 | lang_ar.txt    | @Alhlhli          |                                |
 | Czech (Czech Republic)           | lang_cs.txt    |                   | @PEERSOFTdev                   |
 | Danish (Neutral)                 | lang_da.txt    |                   |                                |
 | German (Germany)                 | lang_de.txt    |                   | @rk-pse @Minding000            |
@@ -75,6 +76,8 @@ External files are discovered at startup. Built-in files are combined into `lang
 
 ## Quality Checklist
 
+- File encoding is in UTF-8(no BOM)
+- Have a newline at the end of the file
 - Menus still have usable accelerators.
 - Dialog text fits inside controls.
 - Placeholders are unchanged and in the correct order.
