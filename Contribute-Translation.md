@@ -56,7 +56,7 @@ When adding a language, use a Windows-recognized locale name ([BCP 47](https://e
 | Estonian (Neutral)               | lang_et.txt    |                   |                                |
 | Finnish (Finland)                | lang_fi.txt    |                   |                                |
 | French (France)                  | lang_fr.txt    |                   | @ebourg                        |
-| Hindi (India)                    | lang_hi.txt    |                   |                                |
+| Hindi (Neutral)                  | lang_hi.txt    |                   |                                |
 | Hungarian (Hungary)              | lang_hu.txt    |                   | @efi99                         |
 | Italian (Italy)                  | lang_it.txt    |                   | @vittoso @bovirus              |
 | Japanese (Neutral)               | lang_ja.txt    | @ShortArrow       |                                |
