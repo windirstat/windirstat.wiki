@@ -2,15 +2,15 @@
 
 WinDirStat is a disk usage analyzer and cleanup assistant for Microsoft Windows. It scans drives or folders, shows where space is used, and gives you tools to inspect, export, and clean up files safely.
 
-Start with the pages below. They are ordered for end users first, then reference material, then developer and contributor information.
+Start with the pages in the sidebar. They are ordered for end users first, then reference material, then developer and contributor information.
 
 ## User Guide
 
-The User Guide covers everything you need to use WinDirStat day-to-day: installing and running your first scan, choosing what to scan, interpreting the results in the file tree and treemap, finding and filtering files, detecting duplicates, and safely cleaning up space.
+The User Guide covers everything you need to use WinDirStat day-to-day: installing and running your first scan, choosing what to scan, interpreting the file tree and visualizations, finding and filtering files, detecting duplicates, inspecting permissions and storage analytics, and cleaning up space.
 
 ## Reference
 
-The Reference section covers topics you may not need every day but are useful to have on hand: plain-language explanations of file system concepts (hardlinks, shadow copies, sparse files, etc.), a complete settings reference, command-line usage and CSV export, keyboard shortcuts, and troubleshooting guides for common problems.
+The Reference section covers topics you may not need every day but are useful to have on hand: plain-language explanations of file system concepts (hardlinks, shadow copies, sparse files, etc.), a complete settings reference, command-line usage and CSV/JSON exports, keyboard shortcuts, and troubleshooting guides for common problems.
 
 ## Developers and Contributors
 

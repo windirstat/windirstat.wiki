@@ -13,8 +13,8 @@ These shortcuts mirror WinDirStat menu commands.
 | `F5` | Refresh Selected |
 | `Shift+F5` | Refresh All |
 | `Ctrl+Alt+E` | Run Elevated |
-| `Ctrl+Alt+S` | Save Results To CSV |
-| `Ctrl+Alt+L` | Load Results From CSV |
+| `Ctrl+Alt+S` | Save Results To CSV/JSON |
+| `Ctrl+Alt+L` | Load Results From CSV/JSON |
 
 ## Scan Controls
 
@@ -35,7 +35,7 @@ These shortcuts mirror WinDirStat menu commands.
 | `F6` | Show Free Space |
 | `F7` | Show Unknown |
 | `F8` | Show File Types |
-| `F9` | Show Treemap |
+| `F9` | Show Visualization (treemap, flame graph, or sunburst) |
 | `F10` | Show Toolbar |
 | `F11` | Show Status Bar |
 
@@ -60,16 +60,16 @@ These shortcuts mirror WinDirStat menu commands.
 | `Ctrl+S` | Open PowerShell |
 | `Ctrl+M` | Move to |
 
-## Treemap
+## Visualization
 
 | Shortcut | Command |
 | --- | --- |
 | `Ctrl+L` | Use Logical Size |
 | `+` or `Num +` | Zoom In |
 | `-` or `Num -` | Zoom Out |
-| `.` or `Num .` | Zoom Reset |
-| `/` or `Ctrl+-` | Select Parent |
-| `*` or `Ctrl++` | Reselect Child |
+| `Ctrl+.` or `Num .` | Zoom Reset |
+| `Num /` or `Ctrl+-` | Select Parent |
+| `Num *` or `Ctrl++` | Reselect Child |
 
 ## Custom Cleanups
 
@@ -78,3 +78,16 @@ These shortcuts mirror WinDirStat menu commands.
 | `Ctrl+0` through `Ctrl+9` | Run configured custom cleanup entry |
 
 Custom cleanup shortcuts are available only for enabled entries that apply to the current selection.
+
+Any number of custom cleanup entries can be configured, but only the first ten positions receive
+`Ctrl+0` through `Ctrl+9`. Reordering entries changes their shortcut assignments. Additional entries use the menu.
+
+## File Watcher Path Filter
+
+These keys apply while the watcher's **Path filter** field has focus.
+
+| Shortcut | Command |
+| --- | --- |
+| `Esc` | Clear the path filter |
+| `Enter` or `Tab` | Move focus to the watcher results |
+| `Ctrl+A` | Select all filter text |

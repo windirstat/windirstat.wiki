@@ -10,6 +10,9 @@ This page explains terms that appear in WinDirStat results, settings, and cleanu
 
 Use physical size when you want to understand actual disk pressure. Use logical size when you want to compare content sizes independent of storage behavior.
 
+For MTP portable devices, both sizes use the content size reported by the device. **Physical Size** does not measure
+its underlying disk allocation. See [Scanning](Scanning) for device-specific limits.
+
 ## Free Space and Unknown Space
 
 `<Free Space>` is space Windows reports as free.
@@ -48,6 +51,8 @@ Limits:
 - Falls back to normal scanning if the MFT cannot be read.
 - Does not replace duplicate detection; duplicate detection still reads file contents for hashing.
 
+MFT record loading can be cancelled from the scan controls.
+
 ## Reparse Points
 
 Reparse points are file-system links or special entries. Common examples are symbolic links, junctions, and volume mount points.
@@ -58,13 +63,62 @@ WinDirStat excludes many reparse points by default because following them can do
 
 Hardlinks are multiple file names that point to one underlying file record. The file's data is stored once, but it can appear in several directories.
 
-When hardlink processing is enabled, WinDirStat can avoid counting the same physical allocation repeatedly and can show hardlink information. If you deduplicate duplicate files with hardlinks, all selected paths become names for the same file data.
+When hardlink processing is enabled, WinDirStat can avoid counting the same physical allocation repeatedly and can
+show hardlink information. Files joined with **Deduplicate with Hardlink** share their data: modifying one linked
+path changes the content visible through the others. Deleting one name does not free the data while other links remain.
+See [Cleaning Up](Cleaning-Up#storage-actions) for selection requirements.
+
+Deduplication handles each selected hash group separately, retaining a source within each group.
 
 ## Cloud Files
 
 Cloud providers can leave placeholder files on disk. Reading placeholder contents may download the file.
 
 WinDirStat can skip cloud links during duplicate detection to prevent accidental downloads. A skipped cloud file may still appear in the normal scan, but it is not hashed for duplicate matching.
+
+## Permissions Scanning
+
+After the disk scan finishes, choose **Tools > Scan Permissions** to open the Permissions tab and scan the file tree.
+This reads allow and deny entries in each accessible item's discretionary access control list (DACL).
+
+- Scan roots include inherited and explicit entries; descendants list only explicit entries.
+- Columns identify the path, account, allow/deny access, summarized rights, and the scope the entry applies to.
+- **Inherited** reports whether inheritance is enabled on the item. It does not identify whether an individual row
+  was inherited. **No** indicates a protected DACL with inheritance disabled.
+- Rights are summarized as Full Control, Modify, Read & Execute, Read, Write, or Special. Special entries also show
+  the access mask in the view; exported reports include a separate **Access Mask** field.
+
+These are permission entries, not an effective-access calculation for a user. Entries that cannot be read are absent,
+so an empty result does not prove that every path has no permissions. Elevation may expose additional accessible items.
+
+Under **Options > Settings > Permissions**, configure up to five highlight rules by account pattern, permission level,
+and color. Account patterns use case-insensitive regular-expression searches; the first matching rule supplies the
+color. A permission level matches entries containing those rights, while **Any** matches any permission level.
+The separate exclusion expression omits matching accounts from new permission scans and reports. Rescan after changing
+that exclusion.
+
+Use **File > Save Permissions To CSV/JSON...** to export the results, or `/SavePermsTo` for automation.
+See [Command Line and Export](Command-Line-and-CSV#save-permissions) for examples and report fields.
+
+Permissions scanning applies to file-system paths; MTP shell items are skipped.
+
+## Storage Analytics and Cost Estimates
+
+After scanning, choose **Tools > Storage Analytics**. The view groups files into **Hot**, **Cool**, **Cold**, and
+**Archive** tiers by time since their last change and shows file counts, logical sizes, and estimated monthly costs.
+Age is based on modification time, not the last time someone read the file.
+
+1. Enter increasing age thresholds in days for the cooler tiers. Leave a threshold blank to disable that tier.
+2. Choose KiB, MiB, GiB, or TiB and enter a nonnegative cost per selected unit per month for each active tier.
+3. Select **Recalculate** after changing thresholds or prices.
+
+Each file goes into the oldest active tier whose threshold it meets; remaining files stay in Hot. The view compares
+the cost of storing everything in Hot with the total of the configured tier costs, and displays the estimated savings.
+Changing the unit rescales the entered prices.
+
+Use your own prices and retention assumptions. This is a model based on scanned logical bytes; it does not move files,
+configure a storage service, or include retrieval, transaction, or other charges. Filters and missing scan data affect
+the estimate.
 
 ## Hibernate File
 

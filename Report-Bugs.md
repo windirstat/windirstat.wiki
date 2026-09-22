@@ -16,16 +16,17 @@ For defects or crashes, include:
 
 | Information | Examples |
 | --- | --- |
-| WinDirStat version | From **Help > About**. |
+| WinDirStat version | Exact version from **Help > About**, including whether it is a release, beta, or local build; include the commit for a local build. |
 | Windows version | Windows 10, Windows 11, Windows Server version, build if known. |
 | CPU architecture | x64, ARM64, or x86. |
 | Install source | Microsoft Store, MSI, portable archive, winget, Chocolatey, Scoop, MSIX, or a local build. |
-| Scan target | Local NTFS drive, folder, network path, removable drive, VHDX, etc. |
-| Scan options | Elevated, accelerated scanning, duplicate scanning, filters, reparse-point settings. |
+| Scan target | Local NTFS drive, one or multiple folders, network path, removable drive, VHDX, or MTP device. |
+| Scan options | Elevation, accelerated scanning, duplicate hash algorithm/sparse hashing, filters, reparse-point exclusions, and permissions scanning. |
+| Affected view | Tree, file types, treemap/sunburst/flame graph, chosen window layout, File Watcher filter, or permissions/analytics view. For display issues, include Windows scaling, app font/toolbar scale, and theme. |
 | Exact steps | Numbered steps from launch to failure. |
 | Expected result | What you expected WinDirStat to do. |
 | Actual result | What happened instead, including exact error text. |
-| Evidence | Screenshots, small sample files, CSV output, or Event Viewer crash details when useful. |
+| Evidence | Screenshots, small sample files, CSV/JSON output, or Event Viewer crash details when useful. |
 
 Do not share private paths, file names, or screenshots that expose sensitive data. Redact them before posting.
 

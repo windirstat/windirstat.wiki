@@ -6,12 +6,42 @@ Scanning builds the result tree that all other views use. Good scan choices make
 
 | Target | Use it when |
 | --- | --- |
-| **All Local Drives** | You want a whole-PC overview of local storage. Network and SUBST drives are not included in this option. |
-| **Individual Drives** | You want one or more specific drives, including removable, network, optical, or RAM drives shown in the list. |
-| **Individual Folder** | You already know which folder or UNC path you want to inspect. |
+| **All Local Drives** | You want a whole-PC overview of local storage. Network drives, SUBST drives, and MTP devices are not included in this option. |
+| **Individual Drives** | You want specific drives or MTP devices, including removable, network, optical, or RAM drives shown in the list. |
+| **Individual Folders** | You want to inspect one or more folders or UNC paths together. |
 | Command-line path | You want to start a scan from a script, shortcut, terminal, or Explorer context menu. |
 
 The drive list shows each accessible drive's total space, free space, and used percentage. Double-clicking a drive in the list starts a scan for that drive.
+
+### Multiple Folders
+
+Choose **Individual Folders** and use the browse button to select folders together, or use the add-folder button
+to append more folders. You can also enter paths separated by `|`:
+
+```text
+C:\Projects|D:\Archives|\\server\share\Reports
+```
+
+The selected folders appear together in one scan. Folder history stores each folder separately. In the history
+list, select an entry and press `Delete` to remove it.
+
+WinDirStat also shows volume and free-space statistics for administrative share drive paths such as
+`\\server\C$`, when Windows permits the query.
+
+### Portable Devices
+
+Connected MTP devices appear alongside drives in the Select Drives dialog. Choose **Individual Drives** and
+select the device; **All Local Drives** does not include MTP devices.
+
+WinDirStat scans the folders and files exposed by the device through Windows. Keep the device connected and
+accessible for scans, refreshes, and file operations. Capacity and free-space information depend on what the
+device reports. MTP file sizes use the reported content size for both logical and physical size, so the physical
+column is not a separate measure of device allocation.
+
+MTP scanning does not use NTFS acceleration. Filesystem-specific commands such as compression, hardlink
+creation, console launch, and permissions scanning are unavailable for these items. To refresh an MTP file,
+refresh its containing folder or the device. Duplicate detection and **Compute Hash** can read device files when
+the device exposes a readable content stream.
 
 ## Elevated Scans
 
@@ -44,9 +74,19 @@ Enable **Scan for duplicate files** in the Select Drives dialog before starting 
 
 Duplicate scanning can be expensive on large drives. If cloud-file skipping is enabled, WinDirStat avoids reading cloud placeholders so duplicate detection does not force files to download.
 
+Choose the duplicate hash algorithm in **Settings > Advanced**, including xxHash (XXH3). Optional sparse hashing
+reduces reads for files over 64 MiB. These matches are labeled **Probable duplicates** because only parts of
+each file are read. See
+[[Search, Filters, and Duplicates|Search-Filters-and-Duplicates]] before acting on sampled matches.
+
 ## Filters
 
-Filters are scan-time rules. They can include or exclude folder paths, include or exclude file names, and exclude files below a minimum size. Filters are saved settings, so remember to clear them before a broad scan.
+Filters are scan-time rules. They can include or exclude folder paths and file names, and exclude files by
+logical size or age since last modification. Filters are saved settings, so remember to clear them before a
+broad scan. Applying changed filtering settings to an open scan starts a fresh scan with those rules.
+
+Use the `<` and `>` comparisons to choose which sizes or ages to exclude. A separate **Ignored by Dropbox** option
+in **Settings > Advanced**, disabled by default, can exclude files and folders marked as ignored by Dropbox.
 
 Use the filter button in the Select Drives dialog, or open **Options > Settings > Filtering**. See [[Search, Filters, and Duplicates|Search-Filters-and-Duplicates]] for examples.
 
@@ -67,3 +107,5 @@ Only disable these exclusions when you understand the folder structure and want 
 | **Refresh All** | Rescan the full target. |
 
 Refresh after cleanup actions when you want the tree, extension list, and treemap to reflect current disk contents.
+
+**Stop** also cancels accelerated scans while NTFS MFT records are being loaded.
