@@ -68,6 +68,7 @@ WinDirStat links several views together. Selecting an item in one view updates t
 - Use **Edit > Search** or `Ctrl+F` to find files by name.
 - Use **File > Refresh Selected** after deleting or moving a subset of results.
 - Use **File > Save Results To CSV/JSON** to export or reopen the scan later. Duplicate and permissions reports have separate save commands; see [[Command Line and Export|Command-Line-and-CSV]].
+- Use **Tools > Recover Deleted Files** when running elevated to search a local drive for deleted files. See [[Recovering Deleted Files|Recovering-Files]] for supported filesystems and recovery limits.
 
 ## Before Cleaning Up
 

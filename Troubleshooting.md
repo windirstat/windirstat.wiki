@@ -128,6 +128,10 @@ Possible causes:
 
 Try selecting the item in Explorer, closing the owning program, then refreshing the WinDirStat result.
 
+## Deleted-File Recovery Is Unavailable or Incomplete
+
+**Tools > Recover Deleted Files** requires **File > Run Elevated**. Its drive list includes accessible local NTFS, exFAT, and FAT drives; network shares and MTP devices are not recovery sources. Deleted files may be absent or unusable when metadata or data has been overwritten, trimmed, or is unsupported. See [[Recovering Deleted Files|Recovering-Files]] for the workflow, assessments, and filesystem limits.
+
 ## Settings Seem Broken
 
 Use **Settings > Advanced > Reset All Preferences** to restart WinDirStat with preferences cleared. In portable mode, settings are stored in `WinDirStat.ini` beside the executable; otherwise they are stored under the user's WinDirStat registry settings.

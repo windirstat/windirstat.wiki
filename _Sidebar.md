@@ -6,6 +6,7 @@
 - [[Reading Results|Reading-Results]]
 - [[Search, Filters, and Duplicates|Search-Filters-and-Duplicates]]
 - [[Cleaning Up|Cleaning-Up]]
+- [[Recovering Deleted Files|Recovering-Files]]
 
 **Reference**
 

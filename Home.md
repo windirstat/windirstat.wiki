@@ -2,19 +2,26 @@
 
 WinDirStat is a disk usage analyzer and cleanup assistant for Microsoft Windows. It scans drives or folders, shows where space is used, and gives you tools to inspect, export, and clean up files safely.
 
-Start with the pages in the sidebar. They are ordered for end users first, then reference material, then developer and contributor information.
-
 ## User Guide
 
-The User Guide covers everything you need to use WinDirStat day-to-day: installing and running your first scan, choosing what to scan, interpreting the file tree and visualizations, finding and filtering files, detecting duplicates, inspecting permissions and storage analytics, and cleaning up space.
+| Goal | Guide |
+| --- | --- |
+| Install WinDirStat and run a first scan | [Getting Started](Getting-Started) |
+| Scan multiple folders, network shares, or MTP devices | [Scanning](Scanning) |
+| Read sizes, treemaps, sunbursts, flame graphs, and file-watcher events | [Reading Results](Reading-Results) |
+| Find files, filter scans, and compare duplicates | [Search, Filters, and Duplicates](Search-Filters-and-Duplicates) |
+| Inspect permissions or estimate storage tier costs | [Advanced Topics](Advanced-Topics#permissions-scanning) |
+| Free space with file operations and Windows tools | [Cleaning Up](Cleaning-Up) |
+| Attempt to recover deleted files from a local drive | [Recovering Deleted Files](Recovering-Files) |
+| Automate scans and save CSV/JSON reports | [Command Line and Export](Command-Line-and-CSV) |
 
 ## Reference
 
-The Reference section covers topics you may not need every day but are useful to have on hand: plain-language explanations of file system concepts (hardlinks, shadow copies, sparse files, etc.), a complete settings reference, command-line usage and CSV/JSON exports, keyboard shortcuts, and troubleshooting guides for common problems.
+See [[Settings]], [[Keyboard Shortcuts|Keyboard-Shortcuts]], and [[Troubleshooting]]. [[Advanced Topics|Advanced-Topics]] explains logical and physical size, hardlinks, cloud files, permissions, and storage tools.
 
 ## Developers and Contributors
 
-The Developers and Contributors section is for people who want to help improve WinDirStat — whether by building and contributing code, adding or updating a translation, or filing useful bug reports and feature requests.
+Help with [[development|Developers]], [[translations|Contribute-Translation]], or [[bug reports and feedback|Report-Bugs]].
 
 ## Safety
 

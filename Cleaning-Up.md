@@ -103,6 +103,7 @@ The **Tools** menu includes analysis and maintenance actions:
 | **Start File Watcher** | Shows a tab that records created, deleted, modified, and renamed files under the scanned target. |
 | **Scan Permissions** | Reads accessible file and folder permission entries. |
 | **Storage Analytics** | Groups files by last-change age and estimates tiered storage costs. |
+| **Recover Deleted Files** | Searches local NTFS, exFAT, and FAT drives for recoverable deleted files; requires elevation. See [Recovering Deleted Files](Recovering-Files). |
 | **Change Folder Dates to Last Change** | Sets folder modification times to the Last Change values in the scan. |
 | **Create Shadow Copy** | Creates a client-accessible Volume Shadow Copy for the selected drive. |
 | **Defragment Volume** | Runs `DEFRAG.EXE <drive>: /O`. |
